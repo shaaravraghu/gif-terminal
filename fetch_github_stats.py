@@ -476,234 +476,79 @@ def calculate_activity_acceleration(
 
 def fetch_recent_commits():
     """
-    Fetch publicly searchable commits from the last 90 days.
+    Load the persistent commit archive.
 
-    GitHub Search is divided into seven-day windows.
-
-    Commit timestamps are converted to IST.
+    GitHub API collection is handled separately by collect_commits.py.
+    Analytics always use every unique commit currently in the archive.
     """
 
-    now = datetime.now(
-        timezone.utc
-    )
+    archive_path = "assets/commit_archive.json"
 
-    start = now - timedelta(
-        days=ACTIVITY_DAYS
-    )
+    if not os.path.exists(archive_path):
+        raise FileNotFoundError(
+            f"{archive_path} not found. Run collect_commits.py first."
+        )
+
+    with open(archive_path, encoding="utf-8") as archive_file:
+        archive = json.load(archive_file)
+
+    if archive.get("username", "").lower() != GITHUB_USERNAME.lower():
+        raise RuntimeError(
+            "Commit archive username does not match GITHUB_USERNAME."
+        )
 
     commits = []
 
-    search_requests = 0
+    for sha, record in archive.get("commits", {}).items():
+        timestamp = record.get("timestamp_ist") or record.get("timestamp_utc")
+        if not timestamp:
+            continue
 
-    window_start = start
+        dt = datetime.fromisoformat(timestamp.replace("Z", "+00:00"))
+        local_dt = dt.astimezone(LOCAL_TIMEZONE)
 
-    while window_start < now:
+        commits.append({
+            "sha": record.get("sha") or sha,
+            "repository": record.get("repository"),
+            "timestamp_utc": record.get("timestamp_utc"),
+            "timestamp_ist": local_dt.isoformat(),
+            "datetime": local_dt,
+            "date": record.get("date") or local_dt.date().isoformat(),
+            "weekday": record.get("weekday") or WEEKDAY_NAMES[local_dt.weekday()],
+            "hour": int(record.get("hour", local_dt.hour)),
+            "minute": int(record.get("minute", local_dt.minute)),
+            "message": record.get("message", ""),
+            "url": record.get("url"),
+        })
 
-        window_end = min(
-            window_start + timedelta(days=7),
-            now,
+    commits.sort(key=lambda item: item["datetime"])
+
+    timestamps = [
+        datetime.fromisoformat(
+            item["timestamp_utc"].replace("Z", "+00:00")
         )
+        for item in commits
+        if item.get("timestamp_utc")
+    ]
 
-        query = (
-            f"author:{GITHUB_USERNAME} "
-            f"committer-date:"
-            f"{window_start.strftime('%Y-%m-%d')}"
-            f".."
-            f"{window_end.strftime('%Y-%m-%d')}"
-        )
-
-        page = 1
-
-        while page <= 500:
-
-            resp = requests.get(
-                f"{REST_URL}/search/commits",
-                headers=_headers(),
-                params={
-                    "q": query,
-                    "per_page": 100,
-                    "page": page,
-                },
-                timeout=30,
-            )
-
-            search_requests += 1
-
-            if resp.status_code != 200:
-
-                print(
-                    "WARNING: commit search failed "
-                    f"({resp.status_code}): "
-                    f"{resp.text[:300]}",
-                    file=sys.stderr,
-                )
-
-                break
-
-            data = resp.json()
-
-            items = data.get(
-                "items",
-                [],
-            )
-
-            if not items:
-                break
-
-            for item in items:
-
-                commit = (
-                    item.get("commit")
-                    or {}
-                )
-
-                committer = (
-                    commit.get("committer")
-                    or {}
-                )
-
-                timestamp = committer.get(
-                    "date"
-                )
-
-                if not timestamp:
-                    continue
-
-                try:
-
-                    dt = datetime.fromisoformat(
-                        timestamp.replace(
-                            "Z",
-                            "+00:00",
-                        )
-                    )
-
-                except ValueError:
-                    continue
-
-                # Enforce the exact 90-day boundary.
-                if not (
-                    start
-                    <= dt
-                    <= now
-                ):
-                    continue
-
-                local_dt = dt.astimezone(
-                    LOCAL_TIMEZONE
-                )
-
-                repository = (
-                    item.get("repository")
-                    or {}
-                ).get("name")
-
-                message = (
-                    commit.get("message")
-                    or ""
-                ).splitlines()[0][:160]
-
-                commits.append({
-                    "sha": item.get("sha"),
-
-                    "repository": repository,
-
-                    "timestamp_utc": timestamp,
-
-                    "timestamp_ist": (
-                        local_dt.isoformat()
-                    ),
-
-                    "datetime": local_dt,
-
-                    "date": (
-                        local_dt.date().isoformat()
-                    ),
-
-                    "weekday": (
-                        WEEKDAY_NAMES[
-                            local_dt.weekday()
-                        ]
-                    ),
-
-                    "hour": local_dt.hour,
-
-                    "minute": local_dt.minute,
-
-                    "message": message,
-
-                    "url": item.get(
-                        "html_url"
-                    ),
-                })
-
-            if len(items) < 100:
-                break
-
-            page += 1
-
-            time.sleep(0.2)
-
-        window_start = window_end
-
-    # Deduplicate commits by SHA.
-    unique = {}
-
-    for commit in commits:
-
-        sha = commit.get("sha")
-
-        if sha:
-            unique[sha] = commit
-
-    commits = list(
-        unique.values()
-    )
-
-    commits.sort(
-        key=lambda x:
-        x["datetime"]
-    )
+    now = datetime.now(timezone.utc)
+    oldest = min(timestamps) if timestamps else now
 
     return {
         "commits": commits,
-
-        "commits_sampled": len(
-            commits
-        ),
-
-        "search_requests": search_requests,
-
-        "period_days": ACTIVITY_DAYS,
-
-        "period_start_utc": (
-            start.isoformat()
-        ),
-
-        "period_end_utc": (
-            now.isoformat()
-        ),
-
-        "period_start_ist": (
-            start.astimezone(
-                LOCAL_TIMEZONE
-            ).isoformat()
-        ),
-
-        "period_end_ist": (
-            now.astimezone(
-                LOCAL_TIMEZONE
-            ).isoformat()
-        ),
-
+        "commits_sampled": len(commits),
+        "search_requests": 0,
+        "period_days": "all_archived",
+        "period_start_utc": oldest.isoformat(),
+        "period_end_utc": now.isoformat(),
+        "period_start_ist": oldest.astimezone(LOCAL_TIMEZONE).isoformat(),
+        "period_end_ist": now.astimezone(LOCAL_TIMEZONE).isoformat(),
         "timezone": "Asia/Kolkata",
-
-        "timezone_label": (
-            "IST (UTC+05:30)"
-        ),
-
-        "source": (
-            "GitHub Commit Search API"
+        "timezone_label": "IST (UTC+05:30)",
+        "source": "Persistent SHA-deduplicated commit archive",
+        "archive_last_updated": archive.get("last_updated"),
+        "archive_total_unique_commits": archive.get(
+            "total_unique_commits", len(commits)
         ),
     }
 
@@ -814,9 +659,7 @@ def calculate_hourly_activity(commits):
             "IST (UTC+05:30)"
         ),
 
-        "hourly_period_days": (
-            ACTIVITY_DAYS
-        ),
+        "hourly_period_days": "all_archived",
 
         "hourly_source": (
             "GitHub Commit Search API"
@@ -903,7 +746,7 @@ def build_activity_heatmap(commits):
     return {
         "timezone": "Asia/Kolkata",
 
-        "period_days": ACTIVITY_DAYS,
+        "period_days": "all_archived",
 
         "metric": "commits",
 
@@ -972,7 +815,7 @@ def calculate_repository_concentration(
 
             "basis": "commits",
 
-            "period_days": ACTIVITY_DAYS,
+            "period_days": "all_archived",
 
             "hhi": 0,
 
@@ -1007,7 +850,7 @@ def calculate_repository_concentration(
 
         "basis": "commits",
 
-        "period_days": ACTIVITY_DAYS,
+        "period_days": "all_archived",
 
         "hhi": round(
             hhi,
@@ -1421,7 +1264,7 @@ def calculate_top_commits_per_week(
         ]
 
     return {
-        "period_days": ACTIVITY_DAYS,
+        "period_days": "all_archived",
 
         "metric": (
             "chronological_commits"
@@ -1465,7 +1308,7 @@ def calculate_activity_bursts(
     if not buckets:
 
         return {
-            "period_days": ACTIVITY_DAYS,
+            "period_days": "all_archived",
 
             "bucket_minutes": 5,
 
@@ -1491,7 +1334,7 @@ def calculate_activity_bursts(
     )[:10]
 
     return {
-        "period_days": ACTIVITY_DAYS,
+        "period_days": "all_archived",
 
         "bucket_minutes": 5,
 
