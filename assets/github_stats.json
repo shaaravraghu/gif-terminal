@@ -1,6 +1,6 @@
 {
   "username": "shaaravraghu",
-  "generated_at": "2026-12-23T05:18:14.926847+00:00",
+  "generated_at": "2026-12-23T05:21:54.653776+00:00",
   "total_contributions": 4542,
   "avg_per_day": 12.34,
   "avg_per_week": 85.7,
@@ -24,67 +24,67 @@
   },
   "weeks_covered": 53,
   "hourly_commit_counts": {
-    "00": 0,
-    "01": 0,
-    "02": 0,
-    "03": 0,
-    "04": 0,
-    "05": 0,
-    "06": 0,
-    "07": 0,
-    "08": 0,
-    "09": 0,
-    "10": 0,
-    "11": 0,
-    "12": 0,
-    "13": 0,
-    "14": 0,
-    "15": 0,
-    "16": 0,
-    "17": 0,
-    "18": 0,
-    "19": 0,
-    "20": 0,
-    "21": 0,
-    "22": 0,
-    "23": 0
+    "00": 55,
+    "01": 143,
+    "02": 40,
+    "03": 23,
+    "04": 10,
+    "05": 4,
+    "06": 4,
+    "07": 6,
+    "08": 16,
+    "09": 115,
+    "10": 150,
+    "11": 253,
+    "12": 170,
+    "13": 144,
+    "14": 141,
+    "15": 153,
+    "16": 170,
+    "17": 172,
+    "18": 312,
+    "19": 333,
+    "20": 188,
+    "21": 167,
+    "22": 442,
+    "23": 231
   },
   "hourly_commit_percentages": {
-    "00": 0,
-    "01": 0,
-    "02": 0,
-    "03": 0,
-    "04": 0,
-    "05": 0,
-    "06": 0,
-    "07": 0,
-    "08": 0,
-    "09": 0,
-    "10": 0,
-    "11": 0,
-    "12": 0,
-    "13": 0,
-    "14": 0,
-    "15": 0,
-    "16": 0,
-    "17": 0,
-    "18": 0,
-    "19": 0,
-    "20": 0,
-    "21": 0,
-    "22": 0,
-    "23": 0
+    "00": 1.6,
+    "01": 4.15,
+    "02": 1.16,
+    "03": 0.67,
+    "04": 0.29,
+    "05": 0.12,
+    "06": 0.12,
+    "07": 0.17,
+    "08": 0.46,
+    "09": 3.34,
+    "10": 4.36,
+    "11": 7.35,
+    "12": 4.94,
+    "13": 4.18,
+    "14": 4.1,
+    "15": 4.45,
+    "16": 4.94,
+    "17": 5.0,
+    "18": 9.06,
+    "19": 9.67,
+    "20": 5.46,
+    "21": 4.85,
+    "22": 12.84,
+    "23": 6.71
   },
-  "hourly_total_commits": 0,
+  "hourly_total_commits": 3442,
   "hourly_timezone": "Asia/Kolkata",
   "hourly_timezone_label": "IST (UTC+05:30)",
   "hourly_period_days": "all_archived",
   "hourly_source": "GitHub Commit Search API",
-  "commits_sampled": 0,
-  "peak_hour": 0,
-  "peak_hour_label": "00:00\u201300:59 IST",
-  "peak_hour_commit_count": 0,
-  "peak_hour_percentage": 0,
+  "commits_sampled": 3442,
+  "peak_hour": 22,
+  "peak_hour_label": "22:00\u201322:59 IST",
+  "peak_hour_commit_count": 442,
+  "peak_hour_percentage": 12.84,
   "most_active_period": "Night",
   "total_additions": 6946010,
   "total_deletions": 50614,
@@ -281,7 +281,7 @@
     "timezone": "Asia/Kolkata",
     "period_days": "all_archived",
     "metric": "commits",
-    "total_commits": 0,
+    "total_commits": 3442,
     "days": [
       "Mon",
       "Tue",
@@ -319,370 +319,370 @@
     ],
     "matrix_counts": {
       "Mon": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
+        "00": 6,
+        "01": 10,
+        "02": 7,
+        "03": 5,
         "04": 0,
         "05": 0,
-        "06": 0,
+        "06": 1,
         "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "08": 6,
+        "09": 75,
+        "10": 43,
+        "11": 77,
+        "12": 4,
+        "13": 18,
+        "14": 8,
+        "15": 17,
+        "16": 25,
+        "17": 8,
+        "18": 30,
+        "19": 34,
+        "20": 21,
+        "21": 56,
+        "22": 22,
+        "23": 36
       },
       "Tue": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
+        "00": 14,
+        "01": 9,
+        "02": 18,
+        "03": 7,
         "04": 0,
         "05": 0,
         "06": 0,
-        "07": 0,
+        "07": 1,
         "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "09": 14,
+        "10": 15,
+        "11": 40,
+        "12": 60,
+        "13": 48,
+        "14": 65,
+        "15": 33,
+        "16": 28,
+        "17": 24,
+        "18": 36,
+        "19": 59,
+        "20": 18,
+        "21": 14,
+        "22": 23,
+        "23": 8
       },
       "Wed": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
+        "00": 11,
+        "01": 6,
+        "02": 5,
+        "03": 2,
         "04": 0,
         "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "06": 1,
+        "07": 4,
+        "08": 3,
+        "09": 6,
+        "10": 55,
+        "11": 69,
+        "12": 30,
+        "13": 26,
+        "14": 13,
+        "15": 42,
+        "16": 44,
+        "17": 40,
+        "18": 56,
+        "19": 63,
+        "20": 23,
+        "21": 15,
+        "22": 42,
+        "23": 55
       },
       "Thu": {
-        "00": 0,
-        "01": 0,
+        "00": 1,
+        "01": 5,
         "02": 0,
-        "03": 0,
+        "03": 2,
         "04": 0,
-        "05": 0,
+        "05": 4,
         "06": 0,
         "07": 0,
         "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "09": 4,
+        "10": 25,
+        "11": 23,
+        "12": 46,
+        "13": 22,
+        "14": 27,
+        "15": 9,
+        "16": 40,
+        "17": 48,
+        "18": 74,
+        "19": 40,
+        "20": 16,
+        "21": 16,
+        "22": 22,
+        "23": 47
       },
       "Fri": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
+        "00": 8,
+        "01": 9,
+        "02": 1,
+        "03": 3,
+        "04": 4,
         "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "06": 1,
+        "07": 1,
+        "08": 1,
+        "09": 5,
+        "10": 12,
+        "11": 44,
+        "12": 20,
+        "13": 15,
+        "14": 14,
+        "15": 27,
+        "16": 17,
+        "17": 37,
+        "18": 22,
+        "19": 33,
+        "20": 32,
+        "21": 8,
+        "22": 17,
+        "23": 23
       },
       "Sat": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
+        "00": 13,
+        "01": 101,
+        "02": 2,
         "03": 0,
         "04": 0,
         "05": 0,
-        "06": 0,
+        "06": 1,
         "07": 0,
-        "08": 0,
-        "09": 0,
+        "08": 2,
+        "09": 2,
         "10": 0,
         "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "12": 5,
+        "13": 8,
+        "14": 12,
+        "15": 20,
+        "16": 1,
+        "17": 2,
+        "18": 25,
+        "19": 4,
+        "20": 5,
+        "21": 41,
+        "22": 22,
+        "23": 36
       },
       "Sun": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
+        "00": 2,
+        "01": 3,
+        "02": 7,
+        "03": 4,
+        "04": 6,
         "05": 0,
         "06": 0,
         "07": 0,
-        "08": 0,
-        "09": 0,
+        "08": 4,
+        "09": 9,
         "10": 0,
         "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "12": 5,
+        "13": 7,
+        "14": 2,
+        "15": 5,
+        "16": 15,
+        "17": 13,
+        "18": 69,
+        "19": 100,
+        "20": 73,
+        "21": 17,
+        "22": 294,
+        "23": 26
       }
     },
     "matrix_percentages": {
       "Mon": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
-        "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "00": 0.17,
+        "01": 0.29,
+        "02": 0.2,
+        "03": 0.15,
+        "04": 0.0,
+        "05": 0.0,
+        "06": 0.03,
+        "07": 0.0,
+        "08": 0.17,
+        "09": 2.18,
+        "10": 1.25,
+        "11": 2.24,
+        "12": 0.12,
+        "13": 0.52,
+        "14": 0.23,
+        "15": 0.49,
+        "16": 0.73,
+        "17": 0.23,
+        "18": 0.87,
+        "19": 0.99,
+        "20": 0.61,
+        "21": 1.63,
+        "22": 0.64,
+        "23": 1.05
       },
       "Tue": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
-        "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "00": 0.41,
+        "01": 0.26,
+        "02": 0.52,
+        "03": 0.2,
+        "04": 0.0,
+        "05": 0.0,
+        "06": 0.0,
+        "07": 0.03,
+        "08": 0.0,
+        "09": 0.41,
+        "10": 0.44,
+        "11": 1.16,
+        "12": 1.74,
+        "13": 1.39,
+        "14": 1.89,
+        "15": 0.96,
+        "16": 0.81,
+        "17": 0.7,
+        "18": 1.05,
+        "19": 1.71,
+        "20": 0.52,
+        "21": 0.41,
+        "22": 0.67,
+        "23": 0.23
       },
       "Wed": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
-        "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "00": 0.32,
+        "01": 0.17,
+        "02": 0.15,
+        "03": 0.06,
+        "04": 0.0,
+        "05": 0.0,
+        "06": 0.03,
+        "07": 0.12,
+        "08": 0.09,
+        "09": 0.17,
+        "10": 1.6,
+        "11": 2.0,
+        "12": 0.87,
+        "13": 0.76,
+        "14": 0.38,
+        "15": 1.22,
+        "16": 1.28,
+        "17": 1.16,
+        "18": 1.63,
+        "19": 1.83,
+        "20": 0.67,
+        "21": 0.44,
+        "22": 1.22,
+        "23": 1.6
       },
       "Thu": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
-        "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "00": 0.03,
+        "01": 0.15,
+        "02": 0.0,
+        "03": 0.06,
+        "04": 0.0,
+        "05": 0.12,
+        "06": 0.0,
+        "07": 0.0,
+        "08": 0.0,
+        "09": 0.12,
+        "10": 0.73,
+        "11": 0.67,
+        "12": 1.34,
+        "13": 0.64,
+        "14": 0.78,
+        "15": 0.26,
+        "16": 1.16,
+        "17": 1.39,
+        "18": 2.15,
+        "19": 1.16,
+        "20": 0.46,
+        "21": 0.46,
+        "22": 0.64,
+        "23": 1.37
       },
       "Fri": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
-        "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "00": 0.23,
+        "01": 0.26,
+        "02": 0.03,
+        "03": 0.09,
+        "04": 0.12,
+        "05": 0.0,
+        "06": 0.03,
+        "07": 0.03,
+        "08": 0.03,
+        "09": 0.15,
+        "10": 0.35,
+        "11": 1.28,
+        "12": 0.58,
+        "13": 0.44,
+        "14": 0.41,
+        "15": 0.78,
+        "16": 0.49,
+        "17": 1.07,
+        "18": 0.64,
+        "19": 0.96,
+        "20": 0.93,
+        "21": 0.23,
+        "22": 0.49,
+        "23": 0.67
       },
       "Sat": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
-        "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "00": 0.38,
+        "01": 2.93,
+        "02": 0.06,
+        "03": 0.0,
+        "04": 0.0,
+        "05": 0.0,
+        "06": 0.03,
+        "07": 0.0,
+        "08": 0.06,
+        "09": 0.06,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.15,
+        "13": 0.23,
+        "14": 0.35,
+        "15": 0.58,
+        "16": 0.03,
+        "17": 0.06,
+        "18": 0.73,
+        "19": 0.12,
+        "20": 0.15,
+        "21": 1.19,
+        "22": 0.64,
+        "23": 1.05
       },
       "Sun": {
-        "00": 0,
-        "01": 0,
-        "02": 0,
-        "03": 0,
-        "04": 0,
-        "05": 0,
-        "06": 0,
-        "07": 0,
-        "08": 0,
-        "09": 0,
-        "10": 0,
-        "11": 0,
-        "12": 0,
-        "13": 0,
-        "14": 0,
-        "15": 0,
-        "16": 0,
-        "17": 0,
-        "18": 0,
-        "19": 0,
-        "20": 0,
-        "21": 0,
-        "22": 0,
-        "23": 0
+        "00": 0.06,
+        "01": 0.09,
+        "02": 0.2,
+        "03": 0.12,
+        "04": 0.17,
+        "05": 0.0,
+        "06": 0.0,
+        "07": 0.0,
+        "08": 0.12,
+        "09": 0.26,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.15,
+        "13": 0.2,
+        "14": 0.06,
+        "15": 0.15,
+        "16": 0.44,
+        "17": 0.38,
+        "18": 2.0,
+        "19": 2.91,
+        "20": 2.12,
+        "21": 0.49,
+        "22": 8.54,
+        "23": 0.76
       }
     }
   },
@@ -708,10 +708,146 @@
     "metric": "Herfindahl-Hirschman Index",
     "basis": "commits",
     "period_days": "all_archived",
-    "hhi": 0,
-    "effective_repositories": 0,
-    "repository_shares": {},
-    "repository_commits": {}
+    "hhi": 0.0605,
+    "effective_repositories": 16.53,
+    "repository_shares": {
+      "shaaravraghu/Instinct": 0.1639,
+      "shaaravraghu/LeetCode": 0.0764,
+      "shaaravraghu/Workday-Issues": 0.0735,
+      "shaaravraghu/shaaravraghu": 0.0683,
+      "shaaravraghu/Python_Syntax": 0.0665,
+      "shaaravraghu/QuantQuestions.io": 0.059,
+      "shaaravraghu/Computer_Networks_Lab": 0.0456,
+      "shaaravraghu/DSA": 0.0395,
+      "shaaravraghu/Advanced_MERN_Syntax": 0.0375,
+      "shaaravraghu/Quantum_Computing_Algorithms": 0.0314,
+      "shaaravraghu/Dvi": 0.0244,
+      "shaaravraghu/SIH_MathWorks_2026": 0.0215,
+      "shaaravraghu/Computer_Oriented_Statistics_Lab": 0.0192,
+      "shaaravraghu/Notepad": 0.0189,
+      "shaaravraghu/Operating_System_Lab_Linux_Notes": 0.0166,
+      "shaaravraghu/Jane-Street-Puzzles": 0.0119,
+      "shaaravraghu/App_Development_Frameworks_Syntax": 0.0116,
+      "shaaravraghu/Crypto_BTC_Trader": 0.011,
+      "shaaravraghu/PARI-GP": 0.0107,
+      "shaaravraghu/GitHub_Guide": 0.0105,
+      "shaaravraghu/Anthropic_Fellows_Preparation": 0.0105,
+      "shaaravraghu/LinkedIn_Saved": 0.0102,
+      "shaaravraghu/Get_Hired_in_2026": 0.0099,
+      "shaaravraghu/Data_Analytics": 0.0084,
+      "shaaravraghu/IICPC": 0.0081,
+      "shaaravraghu/Applications": 0.0078,
+      "shaaravraghu/Weekly_Tasks_Nihar": 0.0076,
+      "shaaravraghu/Developer_Training_Basic": 0.0076,
+      "shaaravraghu/ClipWallet": 0.0073,
+      "shaaravraghu/Python_Libraries_Syntax": 0.0073,
+      "shaaravraghu/Financial_AI_Advisor": 0.0064,
+      "shaaravraghu/GSoC_2026_Proposals": 0.0058,
+      "shaaravraghu/CodeForces": 0.0058,
+      "shaaravraghu/Coding_Syntax": 0.0055,
+      "shaaravraghu/System_Periodic_Storage_Cleaning": 0.0055,
+      "shaaravraghu/whats-new-in-AI-today": 0.0055,
+      "shaaravraghu/online-business": 0.0055,
+      "shaaravraghu/CONM": 0.0049,
+      "shaaravraghu/GitHub_Profiles": 0.0049,
+      "shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription": 0.0041,
+      "shaaravraghu/MATLAB_101": 0.0038,
+      "shaaravraghu/Computer_Networks_Theory": 0.0038,
+      "shaaravraghu/PickaBook": 0.0035,
+      "shaaravraghu/SynnccIT": 0.0032,
+      "shaaravraghu/Random_Motivation_Quotes": 0.0032,
+      "shaaravraghu/JAVA_OOPS": 0.0029,
+      "shaaravraghu/MATLAB_Syntax": 0.0026,
+      "shaaravraghu/Important_Life_Skills": 0.0023,
+      "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents": 0.002,
+      "shaaravraghu/Weekly_Tasks_Sneha": 0.0017,
+      "shaaravraghu/Veda-AI_NSRCEL-IIMB": 0.0017,
+      "shaaravraghu/Intern_Online_Test": 0.0015,
+      "shaaravraghu/DBMS_Assignment": 0.0015,
+      "shaaravraghu/Quant_Hiring_Applications": 0.0015,
+      "shaaravraghu/Agentic-AI-MCP-Syntax": 0.0012,
+      "shaaravraghu/priepo": 0.0012,
+      "shaaravraghu/Project_Scientific_Calculator": 0.0009,
+      "shaaravraghu/GSSoC_2026": 0.0009,
+      "shaaravraghu/Astro": 0.0009,
+      "shaaravraghu/Database_Management_System_Lab": 0.0009,
+      "shaaravraghu/Basic_C-_Algorithms": 0.0006,
+      "shaaravraghu/Reels-Shorts-TikTok": 0.0006,
+      "shaaravraghu/Atlassian_Codegeist_WorkHub": 0.0003,
+      "shaaravraghu/Neuralink_Neural_Signal_Processing": 0.0003,
+      "shaaravraghu/AI_IDE": 0.0003,
+      "shaaravraghu/Summer_Projects_2026_Plan": 0.0003,
+      "shaaravraghu/Run_LLM_Locally": 0.0003
+    },
+    "repository_commits": {
+      "shaaravraghu/Instinct": 564,
+      "shaaravraghu/LeetCode": 263,
+      "shaaravraghu/Workday-Issues": 253,
+      "shaaravraghu/shaaravraghu": 235,
+      "shaaravraghu/Python_Syntax": 229,
+      "shaaravraghu/QuantQuestions.io": 203,
+      "shaaravraghu/Computer_Networks_Lab": 157,
+      "shaaravraghu/DSA": 136,
+      "shaaravraghu/Advanced_MERN_Syntax": 129,
+      "shaaravraghu/Quantum_Computing_Algorithms": 108,
+      "shaaravraghu/Dvi": 84,
+      "shaaravraghu/SIH_MathWorks_2026": 74,
+      "shaaravraghu/Computer_Oriented_Statistics_Lab": 66,
+      "shaaravraghu/Notepad": 65,
+      "shaaravraghu/Operating_System_Lab_Linux_Notes": 57,
+      "shaaravraghu/Jane-Street-Puzzles": 41,
+      "shaaravraghu/App_Development_Frameworks_Syntax": 40,
+      "shaaravraghu/Crypto_BTC_Trader": 38,
+      "shaaravraghu/PARI-GP": 37,
+      "shaaravraghu/GitHub_Guide": 36,
+      "shaaravraghu/Anthropic_Fellows_Preparation": 36,
+      "shaaravraghu/LinkedIn_Saved": 35,
+      "shaaravraghu/Get_Hired_in_2026": 34,
+      "shaaravraghu/Data_Analytics": 29,
+      "shaaravraghu/IICPC": 28,
+      "shaaravraghu/Applications": 27,
+      "shaaravraghu/Weekly_Tasks_Nihar": 26,
+      "shaaravraghu/Developer_Training_Basic": 26,
+      "shaaravraghu/ClipWallet": 25,
+      "shaaravraghu/Python_Libraries_Syntax": 25,
+      "shaaravraghu/Financial_AI_Advisor": 22,
+      "shaaravraghu/GSoC_2026_Proposals": 20,
+      "shaaravraghu/CodeForces": 20,
+      "shaaravraghu/Coding_Syntax": 19,
+      "shaaravraghu/System_Periodic_Storage_Cleaning": 19,
+      "shaaravraghu/whats-new-in-AI-today": 19,
+      "shaaravraghu/online-business": 19,
+      "shaaravraghu/CONM": 17,
+      "shaaravraghu/GitHub_Profiles": 17,
+      "shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription": 14,
+      "shaaravraghu/MATLAB_101": 13,
+      "shaaravraghu/Computer_Networks_Theory": 13,
+      "shaaravraghu/PickaBook": 12,
+      "shaaravraghu/SynnccIT": 11,
+      "shaaravraghu/Random_Motivation_Quotes": 11,
+      "shaaravraghu/JAVA_OOPS": 10,
+      "shaaravraghu/MATLAB_Syntax": 9,
+      "shaaravraghu/Important_Life_Skills": 8,
+      "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents": 7,
+      "shaaravraghu/Weekly_Tasks_Sneha": 6,
+      "shaaravraghu/Veda-AI_NSRCEL-IIMB": 6,
+      "shaaravraghu/Intern_Online_Test": 5,
+      "shaaravraghu/DBMS_Assignment": 5,
+      "shaaravraghu/Quant_Hiring_Applications": 5,
+      "shaaravraghu/Agentic-AI-MCP-Syntax": 4,
+      "shaaravraghu/priepo": 4,
+      "shaaravraghu/Project_Scientific_Calculator": 3,
+      "shaaravraghu/GSSoC_2026": 3,
+      "shaaravraghu/Astro": 3,
+      "shaaravraghu/Database_Management_System_Lab": 3,
+      "shaaravraghu/Basic_C-_Algorithms": 2,
+      "shaaravraghu/Reels-Shorts-TikTok": 2,
+      "shaaravraghu/Atlassian_Codegeist_WorkHub": 1,
+      "shaaravraghu/Neuralink_Neural_Signal_Processing": 1,
+      "shaaravraghu/AI_IDE": 1,
+      "shaaravraghu/Summer_Projects_2026_Plan": 1,
+      "shaaravraghu/Run_LLM_Locally": 1
+    }
   },
   "code_churn": {
     "scope": "repository_history",
@@ -1134,15 +1270,1415 @@
   "top_3_commits_per_week": {
     "period_days": "all_archived",
     "metric": "chronological_commits",
-    "top_3_commits_per_week": {}
+    "top_3_commits_per_week": {
+      "2025-W04": [
+        {
+          "sha": "ec3d120ed52ceb1982ad08f386d3575ed5cc99de",
+          "repository": "shaaravraghu/Basic_C-_Algorithms",
+          "timestamp": "2025-01-21T19:53:13+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Basic_C-_Algorithms/commit/ec3d120ed52ceb1982ad08f386d3575ed5cc99de"
+        },
+        {
+          "sha": "15f2f139d1834bdb289892daed19ac01db0d905e",
+          "repository": "shaaravraghu/Basic_C-_Algorithms",
+          "timestamp": "2025-01-21T19:55:30+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Basic_C-_Algorithms/commit/15f2f139d1834bdb289892daed19ac01db0d905e"
+        },
+        {
+          "sha": "12ef98e1b5a6d3ebc52710238f66986408056578",
+          "repository": "shaaravraghu/Project_Scientific_Calculator",
+          "timestamp": "2025-01-21T19:57:12+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Project_Scientific_Calculator/commit/12ef98e1b5a6d3ebc52710238f66986408056578"
+        }
+      ],
+      "2025-W34": [
+        {
+          "sha": "e7e0122cfb3f00e4b4ccf9dac75873a8e253523b",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-08-20T18:21:31+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/CONM/commit/e7e0122cfb3f00e4b4ccf9dac75873a8e253523b"
+        },
+        {
+          "sha": "1669054b84285a76e4304bf06920fde9be06fecb",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-08-20T18:24:43+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/1669054b84285a76e4304bf06920fde9be06fecb"
+        },
+        {
+          "sha": "ad5f323a252d7f86eda0d6d0f8b90daf9e7b0959",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-08-20T19:19:07+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/ad5f323a252d7f86eda0d6d0f8b90daf9e7b0959"
+        }
+      ],
+      "2025-W35": [
+        {
+          "sha": "98025e48af51af76f2ecb64133b306d8be513386",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2025-08-30T14:30:00+05:30",
+          "message": "11.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/98025e48af51af76f2ecb64133b306d8be513386"
+        }
+      ],
+      "2025-W37": [
+        {
+          "sha": "773aa055453ad76954e17d44cc496b76b33a3de3",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-09-10T15:42:26+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/773aa055453ad76954e17d44cc496b76b33a3de3"
+        },
+        {
+          "sha": "443ad4b830270b7e570a309169663dfccfc22d96",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-09-10T15:43:54+05:30",
+          "message": "Delete 10 September 2025.cpp",
+          "url": "https://github.com/shaaravraghu/CONM/commit/443ad4b830270b7e570a309169663dfccfc22d96"
+        },
+        {
+          "sha": "138c22f1a2361779b213dbc2d19a1fb5ca12d4ac",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-09-10T15:46:46+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/138c22f1a2361779b213dbc2d19a1fb5ca12d4ac"
+        }
+      ],
+      "2025-W38": [
+        {
+          "sha": "06b13ae4c2d935027e66c9d7f39c144d52eb4e12",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-09-17T15:20:31+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/06b13ae4c2d935027e66c9d7f39c144d52eb4e12"
+        }
+      ],
+      "2025-W39": [
+        {
+          "sha": "659ea5d7d848bae397bdb0469cb0994630c76363",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-09-24T14:33:14+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/659ea5d7d848bae397bdb0469cb0994630c76363"
+        },
+        {
+          "sha": "8a7f62d407c2ac13d5edb29ed41cedd2f8207208",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-09-24T15:07:00+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/8a7f62d407c2ac13d5edb29ed41cedd2f8207208"
+        }
+      ],
+      "2025-W41": [
+        {
+          "sha": "1a12787573d39a057d92ff53d6cdf9c07b0e446d",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-10-08T15:26:02+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/CONM/commit/1a12787573d39a057d92ff53d6cdf9c07b0e446d"
+        }
+      ],
+      "2025-W42": [
+        {
+          "sha": "e262f021e8650ae1a5a0fded5446e0d71a44583e",
+          "repository": "shaaravraghu/JAVA_OOPS",
+          "timestamp": "2025-10-13T18:09:30+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/JAVA_OOPS/commit/e262f021e8650ae1a5a0fded5446e0d71a44583e"
+        },
+        {
+          "sha": "a862fbc704b6be10d8d52e75454aa3fa3e89c048",
+          "repository": "shaaravraghu/Coding_Syntax",
+          "timestamp": "2025-10-14T23:34:54+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Coding_Syntax/commit/a862fbc704b6be10d8d52e75454aa3fa3e89c048"
+        },
+        {
+          "sha": "700fe7dcc04f4d65cfd5b00e5607f6761c7ea018",
+          "repository": "shaaravraghu/Coding_Syntax",
+          "timestamp": "2025-10-14T23:35:21+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Coding_Syntax/commit/700fe7dcc04f4d65cfd5b00e5607f6761c7ea018"
+        }
+      ],
+      "2025-W43": [
+        {
+          "sha": "73cda07ae253b66e460e2b2567d8233090d5fae0",
+          "repository": "shaaravraghu/Coding_Syntax",
+          "timestamp": "2025-10-25T15:41:47+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Coding_Syntax/commit/73cda07ae253b66e460e2b2567d8233090d5fae0"
+        }
+      ],
+      "2025-W44": [
+        {
+          "sha": "76c0925c778d36b3ef1755944043dfce7d341a79",
+          "repository": "shaaravraghu/CONM",
+          "timestamp": "2025-10-29T06:56:03+05:30",
+          "message": "Euler's method for second order derivatives with multiple variables",
+          "url": "https://github.com/shaaravraghu/CONM/commit/76c0925c778d36b3ef1755944043dfce7d341a79"
+        }
+      ],
+      "2025-W45": [
+        {
+          "sha": "386a6579e9974b422485574fcc5c2270ee622496",
+          "repository": "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents",
+          "timestamp": "2025-11-09T18:10:26+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents/commit/386a6579e9974b422485574fcc5c2270ee622496"
+        },
+        {
+          "sha": "a4a4b77dbdf68251b6b54d3af75a15733e658266",
+          "repository": "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents",
+          "timestamp": "2025-11-09T18:11:09+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents/commit/a4a4b77dbdf68251b6b54d3af75a15733e658266"
+        },
+        {
+          "sha": "ab99b9869b3bff248e66644d809e2b2f708d70f8",
+          "repository": "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents",
+          "timestamp": "2025-11-09T18:11:55+05:30",
+          "message": "Delete dedalus-swarm-backend.zip",
+          "url": "https://github.com/shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents/commit/ab99b9869b3bff248e66644d809e2b2f708d70f8"
+        }
+      ],
+      "2025-W46": [
+        {
+          "sha": "67ced4d59608ef9938de6e8639e568249417daa0",
+          "repository": "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents",
+          "timestamp": "2025-11-11T07:06:53+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents/commit/67ced4d59608ef9938de6e8639e568249417daa0"
+        },
+        {
+          "sha": "e2f9eb35e9316c6ac948a9c2bce921fd40eef020",
+          "repository": "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents",
+          "timestamp": "2025-11-11T09:21:25+05:30",
+          "message": "Refactor main.py for improved structure and clarity",
+          "url": "https://github.com/shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents/commit/e2f9eb35e9316c6ac948a9c2bce921fd40eef020"
+        },
+        {
+          "sha": "7efa8355ed92285ca35720508e2bbc2a674f0ebc",
+          "repository": "shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents",
+          "timestamp": "2025-11-11T09:27:31+05:30",
+          "message": "10 Nov",
+          "url": "https://github.com/shaaravraghu/Dedalus_Labs_BreakInSF_Project_Assistant_Swarm_Agents/commit/7efa8355ed92285ca35720508e2bbc2a674f0ebc"
+        }
+      ],
+      "2025-W47": [
+        {
+          "sha": "7598a6f3a46b211a8a4383916ce72bd9a8fbd583",
+          "repository": "shaaravraghu/Advanced_MERN_Syntax",
+          "timestamp": "2025-11-19T17:30:20+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Advanced_MERN_Syntax/commit/7598a6f3a46b211a8a4383916ce72bd9a8fbd583"
+        },
+        {
+          "sha": "3c47a1ed4c1e29d4893f48ba4334a4b37b92fd68",
+          "repository": "shaaravraghu/Advanced_MERN_Syntax",
+          "timestamp": "2025-11-19T17:31:33+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Advanced_MERN_Syntax/commit/3c47a1ed4c1e29d4893f48ba4334a4b37b92fd68"
+        },
+        {
+          "sha": "738053d7aba8ece7b794d130c87be6b22c7a6d41",
+          "repository": "shaaravraghu/Advanced_MERN_Syntax",
+          "timestamp": "2025-11-19T17:33:17+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Advanced_MERN_Syntax/commit/738053d7aba8ece7b794d130c87be6b22c7a6d41"
+        }
+      ],
+      "2025-W48": [
+        {
+          "sha": "e883d1d29694ae02ade45fc6dfc4abe3ae00edcb",
+          "repository": "shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription",
+          "timestamp": "2025-11-24T00:51:31+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription/commit/e883d1d29694ae02ade45fc6dfc4abe3ae00edcb"
+        },
+        {
+          "sha": "95e55bda3550b35b07a88924ad1595a3fc32477d",
+          "repository": "shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription",
+          "timestamp": "2025-11-24T09:50:32+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription/commit/95e55bda3550b35b07a88924ad1595a3fc32477d"
+        },
+        {
+          "sha": "e131bff5d5d10762a43115c8084d5ac20518b3e4",
+          "repository": "shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription",
+          "timestamp": "2025-11-24T09:51:03+05:30",
+          "message": "Delete New folder (2).zip",
+          "url": "https://github.com/shaaravraghu/Attack_Capital_Front_End_Project_AI_Audio_Scribing_Meeting_Transcription/commit/e131bff5d5d10762a43115c8084d5ac20518b3e4"
+        }
+      ],
+      "2025-W52": [
+        {
+          "sha": "e2cfe7d3f3a7ed0c547bf2375089636593192223",
+          "repository": "shaaravraghu/Atlassian_Codegeist_WorkHub",
+          "timestamp": "2025-12-23T12:00:00+05:30",
+          "message": "save: workspace changes 2025-12-23T06:29:59Z",
+          "url": "https://github.com/shaaravraghu/Atlassian_Codegeist_WorkHub/commit/e2cfe7d3f3a7ed0c547bf2375089636593192223"
+        },
+        {
+          "sha": "8007448d431ec67deb76538092492ab8158628a1",
+          "repository": "shaaravraghu/Neuralink_Neural_Signal_Processing",
+          "timestamp": "2025-12-25T12:19:17+05:30",
+          "message": "Add project files",
+          "url": "https://github.com/shaaravraghu/Neuralink_Neural_Signal_Processing/commit/8007448d431ec67deb76538092492ab8158628a1"
+        },
+        {
+          "sha": "6f8d803c78cc51bc428b807d02fc7d0b5fa2fe28",
+          "repository": "shaaravraghu/Crypto_BTC_Trader",
+          "timestamp": "2025-12-28T00:53:54+05:30",
+          "message": "chore: commit workspace changes",
+          "url": "https://github.com/shaaravraghu/Crypto_BTC_Trader/commit/6f8d803c78cc51bc428b807d02fc7d0b5fa2fe28"
+        }
+      ],
+      "2026-W01": [
+        {
+          "sha": "50edb6f6b41b7edca9c98a9c12dfa887a2678074",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-01-02T17:50:48+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/50edb6f6b41b7edca9c98a9c12dfa887a2678074"
+        },
+        {
+          "sha": "507e05c42147aa10abe8ba12f42534aca9f1fa0f",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-01-02T17:51:13+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/507e05c42147aa10abe8ba12f42534aca9f1fa0f"
+        }
+      ],
+      "2026-W02": [
+        {
+          "sha": "bf4984952f7f6994f7d86c1d575db4d7f292e165",
+          "repository": "shaaravraghu/Financial_AI_Advisor",
+          "timestamp": "2026-01-05T10:48:25+05:30",
+          "message": "Initial commit: Financial AI Advisor with Gemini integration",
+          "url": "https://github.com/shaaravraghu/Financial_AI_Advisor/commit/bf4984952f7f6994f7d86c1d575db4d7f292e165"
+        },
+        {
+          "sha": "82a6c8f8caf78f8507058517bf3ad4a9709cb758",
+          "repository": "shaaravraghu/Financial_AI_Advisor",
+          "timestamp": "2026-01-05T17:20:00+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Financial_AI_Advisor/commit/82a6c8f8caf78f8507058517bf3ad4a9709cb758"
+        },
+        {
+          "sha": "803ad327dc72aa5408dfb4a012fd93749038cb32",
+          "repository": "shaaravraghu/Financial_AI_Advisor",
+          "timestamp": "2026-01-05T17:35:47+05:30",
+          "message": "Merge with remote: Keep local comprehensive README",
+          "url": "https://github.com/shaaravraghu/Financial_AI_Advisor/commit/803ad327dc72aa5408dfb4a012fd93749038cb32"
+        }
+      ],
+      "2026-W03": [
+        {
+          "sha": "b155350a52d1468941605535bcf742834f00decb",
+          "repository": "shaaravraghu/Operating_System_Lab_Linux_Notes",
+          "timestamp": "2026-01-12T09:35:50+05:30",
+          "message": "Post Assignment 3",
+          "url": "https://github.com/shaaravraghu/Operating_System_Lab_Linux_Notes/commit/b155350a52d1468941605535bcf742834f00decb"
+        },
+        {
+          "sha": "4a9f6e472153ae24459efdc99926a2fe35a4b1ab",
+          "repository": "shaaravraghu/Crypto_BTC_Trader",
+          "timestamp": "2026-01-12T19:21:13+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Crypto_BTC_Trader/commit/4a9f6e472153ae24459efdc99926a2fe35a4b1ab"
+        },
+        {
+          "sha": "4992b2eddab25a0ca24deb8d762b7df4de40f45e",
+          "repository": "shaaravraghu/Coding_Syntax",
+          "timestamp": "2026-01-12T19:23:21+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Coding_Syntax/commit/4992b2eddab25a0ca24deb8d762b7df4de40f45e"
+        }
+      ],
+      "2026-W04": [
+        {
+          "sha": "7fd2aad1217286c854881976c903b910c49d0960",
+          "repository": "shaaravraghu/AI_IDE",
+          "timestamp": "2026-01-19T18:37:18+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/AI_IDE/commit/7fd2aad1217286c854881976c903b910c49d0960"
+        },
+        {
+          "sha": "2093a3abf0bf06e30cd6aaa3905a686cd771f06a",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-01-20T11:32:08+05:30",
+          "message": "Plotting Data",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/2093a3abf0bf06e30cd6aaa3905a686cd771f06a"
+        },
+        {
+          "sha": "1354e5b5bacd350467deb703031c094876bebfd0",
+          "repository": "shaaravraghu/Operating_System_Lab_Linux_Notes",
+          "timestamp": "2026-01-21T13:54:16+05:30",
+          "message": "Post Assignment 4",
+          "url": "https://github.com/shaaravraghu/Operating_System_Lab_Linux_Notes/commit/1354e5b5bacd350467deb703031c094876bebfd0"
+        }
+      ],
+      "2026-W05": [
+        {
+          "sha": "36454ff185d722918bfe5dffbd498e49fe1182f8",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-01-27T12:06:00+05:30",
+          "message": "27 Jan",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/36454ff185d722918bfe5dffbd498e49fe1182f8"
+        },
+        {
+          "sha": "cf1573e40a71eaefd22804a0ea7f5cdf808516cf",
+          "repository": "shaaravraghu/Operating_System_Lab_Linux_Notes",
+          "timestamp": "2026-01-28T10:38:06+05:30",
+          "message": "Post Assignment 6",
+          "url": "https://github.com/shaaravraghu/Operating_System_Lab_Linux_Notes/commit/cf1573e40a71eaefd22804a0ea7f5cdf808516cf"
+        }
+      ],
+      "2026-W07": [
+        {
+          "sha": "6d2844be867e7de0885e0e15b382621ed55cb105",
+          "repository": "shaaravraghu/Coding_Syntax",
+          "timestamp": "2026-02-09T09:07:41+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Coding_Syntax/commit/6d2844be867e7de0885e0e15b382621ed55cb105"
+        },
+        {
+          "sha": "96d2e8b4ad2f9ce810bcb6e8b864317c4876ec7a",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-02-10T11:58:13+05:30",
+          "message": "10 Feb",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/96d2e8b4ad2f9ce810bcb6e8b864317c4876ec7a"
+        },
+        {
+          "sha": "bd8b57ec6e9de08b846a0cc62092658c8cf60f12",
+          "repository": "shaaravraghu/Operating_System_Lab_Linux_Notes",
+          "timestamp": "2026-02-11T14:47:08+05:30",
+          "message": "Post Assignment 7",
+          "url": "https://github.com/shaaravraghu/Operating_System_Lab_Linux_Notes/commit/bd8b57ec6e9de08b846a0cc62092658c8cf60f12"
+        }
+      ],
+      "2026-W08": [
+        {
+          "sha": "fa8cec7f8ac9d0569cac238474a00be02ca78b32",
+          "repository": "shaaravraghu/Operating_System_Lab_Linux_Notes",
+          "timestamp": "2026-02-18T17:03:06+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Operating_System_Lab_Linux_Notes/commit/fa8cec7f8ac9d0569cac238474a00be02ca78b32"
+        },
+        {
+          "sha": "2f7738014c7d4ebc1e317f3f849aab3823f6326b",
+          "repository": "shaaravraghu/Operating_System_Lab_Linux_Notes",
+          "timestamp": "2026-02-18T17:03:27+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Operating_System_Lab_Linux_Notes/commit/2f7738014c7d4ebc1e317f3f849aab3823f6326b"
+        },
+        {
+          "sha": "1d26cf25513d97bde4b1a22eb934159c15de9c7c",
+          "repository": "shaaravraghu/ClipWallet",
+          "timestamp": "2026-02-19T18:43:11+05:30",
+          "message": "Commit with Dynamic copy working",
+          "url": "https://github.com/shaaravraghu/ClipWallet/commit/1d26cf25513d97bde4b1a22eb934159c15de9c7c"
+        }
+      ],
+      "2026-W09": [
+        {
+          "sha": "e7271af1f24f90f1b6584061613fca1f43afb527",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-02-24T10:55:53+05:30",
+          "message": "#UNIFORM(A,B)",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/e7271af1f24f90f1b6584061613fca1f43afb527"
+        },
+        {
+          "sha": "3db278203b81bd1f03d59d98849cbd79743c70e5",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-02-24T11:07:33+05:30",
+          "message": "# NORMAL(mu, sigma)",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/3db278203b81bd1f03d59d98849cbd79743c70e5"
+        },
+        {
+          "sha": "75ebc4f0cc77089cb63fec12e7d2e9d196255218",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-02-24T11:08:39+05:30",
+          "message": "# Chi^2 distribution",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/75ebc4f0cc77089cb63fec12e7d2e9d196255218"
+        }
+      ],
+      "2026-W11": [
+        {
+          "sha": "d1c49c2e42c0403c4adf974fd0a75976bc6310ec",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-03-09T11:31:49+05:30",
+          "message": "basic tokens done",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/d1c49c2e42c0403c4adf974fd0a75976bc6310ec"
+        },
+        {
+          "sha": "a5e9417d2152618b2b2039d20a109a55f0198edc",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-03-09T12:41:30+05:30",
+          "message": "Create R_Control_Statements",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/a5e9417d2152618b2b2039d20a109a55f0198edc"
+        },
+        {
+          "sha": "054205f398ec4c801ffc6be70740eb60607404db",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-03-09T19:36:50+05:30",
+          "message": "vectors done",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/054205f398ec4c801ffc6be70740eb60607404db"
+        }
+      ],
+      "2026-W13": [
+        {
+          "sha": "a9c80506a3029f9a1135d6a5e1c5965b02435ce6",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-03-26T10:48:25+05:30",
+          "message": "additional features",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/a9c80506a3029f9a1135d6a5e1c5965b02435ce6"
+        },
+        {
+          "sha": "34dabfae8d1d1adbd1417767d7e56105cbe2cb3e",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-03-26T11:01:58+05:30",
+          "message": "Additional",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/34dabfae8d1d1adbd1417767d7e56105cbe2cb3e"
+        },
+        {
+          "sha": "ebf6bde0dd7f603b3729cef1c5fb7e798011234c",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-03-26T11:59:31+05:30",
+          "message": "continuous variables, frequency, bivariate data",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/ebf6bde0dd7f603b3729cef1c5fb7e798011234c"
+        }
+      ],
+      "2026-W14": [
+        {
+          "sha": "db26b96ce9649371e638e67f257ac2c30712f3a9",
+          "repository": "shaaravraghu/GSoC_2026_Proposals",
+          "timestamp": "2026-03-30T13:58:01+05:30",
+          "message": "Add agentic cognitive firewall project",
+          "url": "https://github.com/shaaravraghu/GSoC_2026_Proposals/commit/db26b96ce9649371e638e67f257ac2c30712f3a9"
+        },
+        {
+          "sha": "bbb75bb4dc975f04e60c8359a7ee830e9e234522",
+          "repository": "shaaravraghu/GSoC_2026_Proposals",
+          "timestamp": "2026-03-30T13:59:25+05:30",
+          "message": "Add tensormap project",
+          "url": "https://github.com/shaaravraghu/GSoC_2026_Proposals/commit/bbb75bb4dc975f04e60c8359a7ee830e9e234522"
+        },
+        {
+          "sha": "50d5d4a7948e789eb1170db1ca8a52d555b6c500",
+          "repository": "shaaravraghu/GSoC_2026_Proposals",
+          "timestamp": "2026-03-30T13:59:55+05:30",
+          "message": "Add OWASP bug logging tool",
+          "url": "https://github.com/shaaravraghu/GSoC_2026_Proposals/commit/50d5d4a7948e789eb1170db1ca8a52d555b6c500"
+        }
+      ],
+      "2026-W15": [
+        {
+          "sha": "f29972369bfb517e169c6243a6f7c3b6e3c5dac4",
+          "repository": "shaaravraghu/Financial_AI_Advisor",
+          "timestamp": "2026-04-06T11:05:38+05:30",
+          "message": "6 Apr",
+          "url": "https://github.com/shaaravraghu/Financial_AI_Advisor/commit/f29972369bfb517e169c6243a6f7c3b6e3c5dac4"
+        },
+        {
+          "sha": "54b0beeb81bb9d93182c61cc45d6c4b37f57ba19",
+          "repository": "shaaravraghu/Financial_AI_Advisor",
+          "timestamp": "2026-04-06T11:05:58+05:30",
+          "message": "6 Apr",
+          "url": "https://github.com/shaaravraghu/Financial_AI_Advisor/commit/54b0beeb81bb9d93182c61cc45d6c4b37f57ba19"
+        },
+        {
+          "sha": "6c9dd63c03e0a606c2f2fd7790ee5bb8b8df1af4",
+          "repository": "shaaravraghu/Financial_AI_Advisor",
+          "timestamp": "2026-04-06T11:06:18+05:30",
+          "message": "6 Apr",
+          "url": "https://github.com/shaaravraghu/Financial_AI_Advisor/commit/6c9dd63c03e0a606c2f2fd7790ee5bb8b8df1af4"
+        }
+      ],
+      "2026-W16": [
+        {
+          "sha": "54641d535bc197721739902fa634127c0fb02b72",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-04-14T11:28:30+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/54641d535bc197721739902fa634127c0fb02b72"
+        },
+        {
+          "sha": "c2f86370d43ad1d5562d1e7bdbee5c3fbb848bef",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-04-14T12:59:34+05:30",
+          "message": "14 Apr 13:59",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/c2f86370d43ad1d5562d1e7bdbee5c3fbb848bef"
+        },
+        {
+          "sha": "6fea6ffb2ca0855f4495e70d6e7b7d610b9d5f8c",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-04-14T13:00:50+05:30",
+          "message": "Delete residency2.txt",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/6fea6ffb2ca0855f4495e70d6e7b7d610b9d5f8c"
+        }
+      ],
+      "2026-W17": [
+        {
+          "sha": "2ffc5e6f5265a365034ada8d3387dde2730ed1b8",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-04-21T16:04:43+05:30",
+          "message": "Update tasks and server list for Week 19-25",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/2ffc5e6f5265a365034ada8d3387dde2730ed1b8"
+        },
+        {
+          "sha": "fdd304fd5ae8bbb7db1c920737e8dbca09cde99f",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-04-21T18:33:03+05:30",
+          "message": "Add new tasks for Week 19-25",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/fdd304fd5ae8bbb7db1c920737e8dbca09cde99f"
+        },
+        {
+          "sha": "60683424427d778298c80c7c873a558b269ae02e",
+          "repository": "shaaravraghu/Computer_Oriented_Statistics_Lab",
+          "timestamp": "2026-04-21T19:29:57+05:30",
+          "message": "Create Assignment",
+          "url": "https://github.com/shaaravraghu/Computer_Oriented_Statistics_Lab/commit/60683424427d778298c80c7c873a558b269ae02e"
+        }
+      ],
+      "2026-W18": [
+        {
+          "sha": "4f8e0630391b26378b643972627c5414bcba5947",
+          "repository": "shaaravraghu/Quantum_Computing_Algorithms",
+          "timestamp": "2026-04-28T09:56:02+05:30",
+          "message": "Create empty",
+          "url": "https://github.com/shaaravraghu/Quantum_Computing_Algorithms/commit/4f8e0630391b26378b643972627c5414bcba5947"
+        },
+        {
+          "sha": "a8b84cccbcc9074513ae977fb5d0519748365b2f",
+          "repository": "shaaravraghu/Quantum_Computing_Algorithms",
+          "timestamp": "2026-04-28T09:56:22+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Quantum_Computing_Algorithms/commit/a8b84cccbcc9074513ae977fb5d0519748365b2f"
+        },
+        {
+          "sha": "4239e308b9e38613ea1b6b759c3d62820e367faf",
+          "repository": "shaaravraghu/Quantum_Computing_Algorithms",
+          "timestamp": "2026-04-28T09:56:39+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Quantum_Computing_Algorithms/commit/4239e308b9e38613ea1b6b759c3d62820e367faf"
+        }
+      ],
+      "2026-W19": [
+        {
+          "sha": "543beb29a44083665b77fdf50e254cee25c79de9",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-05-05T01:59:21+05:30",
+          "message": "Create WorkResolvAutomata.txt",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/543beb29a44083665b77fdf50e254cee25c79de9"
+        },
+        {
+          "sha": "4d9baa8e5d105014fd8f7f76bb1cf699855bff13",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-05-05T02:00:25+05:30",
+          "message": "Document co-founders' backgrounds and technical skills",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/4d9baa8e5d105014fd8f7f76bb1cf699855bff13"
+        },
+        {
+          "sha": "a22cfa8a6df4af81eeba31a5576593097ac9f72c",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-05-05T02:01:20+05:30",
+          "message": "Update WorkResolvAutomata.txt with cofounder info",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/a22cfa8a6df4af81eeba31a5576593097ac9f72c"
+        }
+      ],
+      "2026-W20": [
+        {
+          "sha": "e71bd9bbf35e40af874594d3c74a77a804560ec4",
+          "repository": "shaaravraghu/Advanced_MERN_Syntax",
+          "timestamp": "2026-05-11T17:41:11+05:30",
+          "message": "Update README.md",
+          "url": "https://github.com/shaaravraghu/Advanced_MERN_Syntax/commit/e71bd9bbf35e40af874594d3c74a77a804560ec4"
+        },
+        {
+          "sha": "88dfc2a4864b29118e8236b5a0463dc1a0415533",
+          "repository": "shaaravraghu/Advanced_MERN_Syntax",
+          "timestamp": "2026-05-11T20:37:40+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Advanced_MERN_Syntax/commit/88dfc2a4864b29118e8236b5a0463dc1a0415533"
+        },
+        {
+          "sha": "8560ceb691f8a7f027fbeb69af7f70b37ef1ce75",
+          "repository": "shaaravraghu/Advanced_MERN_Syntax",
+          "timestamp": "2026-05-11T20:39:18+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/Advanced_MERN_Syntax/commit/8560ceb691f8a7f027fbeb69af7f70b37ef1ce75"
+        }
+      ],
+      "2026-W21": [
+        {
+          "sha": "dd77fc7d99aefdad8ad57061939486d928c991ba",
+          "repository": "shaaravraghu/Workday-Issues",
+          "timestamp": "2026-05-18T19:15:05+05:30",
+          "message": "Create updates",
+          "url": "https://github.com/shaaravraghu/Workday-Issues/commit/dd77fc7d99aefdad8ad57061939486d928c991ba"
+        },
+        {
+          "sha": "3dc6b97cd6f1eca13f1ae63ea5b9626498408cf1",
+          "repository": "shaaravraghu/Workday-Issues",
+          "timestamp": "2026-05-18T19:18:59+05:30",
+          "message": "Add updates for May 17 with issue summary",
+          "url": "https://github.com/shaaravraghu/Workday-Issues/commit/3dc6b97cd6f1eca13f1ae63ea5b9626498408cf1"
+        },
+        {
+          "sha": "f4a4afad6db652321190576631846910d80bef43",
+          "repository": "shaaravraghu/Workday-Issues",
+          "timestamp": "2026-05-18T19:41:21+05:30",
+          "message": "Update updates",
+          "url": "https://github.com/shaaravraghu/Workday-Issues/commit/f4a4afad6db652321190576631846910d80bef43"
+        }
+      ],
+      "2026-W22": [
+        {
+          "sha": "bedb899119fca670885589d6a30d3d011191dc87",
+          "repository": "shaaravraghu/GitHub_Guide",
+          "timestamp": "2026-05-26T11:23:45+05:30",
+          "message": "Revise AI Prompt Template for PR review process",
+          "url": "https://github.com/shaaravraghu/GitHub_Guide/commit/bedb899119fca670885589d6a30d3d011191dc87"
+        },
+        {
+          "sha": "c9457f99c84c87fe1c63d95f158fb8b92d782d45",
+          "repository": "shaaravraghu/GitHub_Guide",
+          "timestamp": "2026-05-26T11:26:31+05:30",
+          "message": "Update PR review methodology documentation",
+          "url": "https://github.com/shaaravraghu/GitHub_Guide/commit/c9457f99c84c87fe1c63d95f158fb8b92d782d45"
+        },
+        {
+          "sha": "79c9944b3f1992a7e4fef7d509934dc05b480d1b",
+          "repository": "shaaravraghu/Veda-AI_NSRCEL-IIMB",
+          "timestamp": "2026-05-28T01:13:23+05:30",
+          "message": "Phase 2 implemented",
+          "url": "https://github.com/shaaravraghu/Veda-AI_NSRCEL-IIMB/commit/79c9944b3f1992a7e4fef7d509934dc05b480d1b"
+        }
+      ],
+      "2026-W23": [
+        {
+          "sha": "d9af4f22cf1d62333668c0e2154f4a4ba8316f90",
+          "repository": "shaaravraghu/GitHub_Guide",
+          "timestamp": "2026-06-01T13:36:57+05:30",
+          "message": "Add co-author information to PR_Co-authors",
+          "url": "https://github.com/shaaravraghu/GitHub_Guide/commit/d9af4f22cf1d62333668c0e2154f4a4ba8316f90"
+        },
+        {
+          "sha": "7ae6a9caec0b14bced318af762fe5ce00b4dacaa",
+          "repository": "shaaravraghu/Weekly_Tasks_Nihar",
+          "timestamp": "2026-06-01T15:05:28+05:30",
+          "message": "Update AWS.md",
+          "url": "https://github.com/shaaravraghu/Weekly_Tasks_Nihar/commit/7ae6a9caec0b14bced318af762fe5ce00b4dacaa"
+        },
+        {
+          "sha": "2dec2f14d52ff05515c25bfee86c92048fba66c7",
+          "repository": "shaaravraghu/Weekly_Tasks_Nihar",
+          "timestamp": "2026-06-01T15:06:04+05:30",
+          "message": "Update Django.md",
+          "url": "https://github.com/shaaravraghu/Weekly_Tasks_Nihar/commit/2dec2f14d52ff05515c25bfee86c92048fba66c7"
+        }
+      ],
+      "2026-W25": [
+        {
+          "sha": "a90b121bd2d6998dc76dc72abf2d2263b723790c",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-06-17T17:53:36+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/a90b121bd2d6998dc76dc72abf2d2263b723790c"
+        },
+        {
+          "sha": "4e64cc7e7330a6b14239d9ffbdefb9f30b18767c",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-06-17T17:55:19+05:30",
+          "message": "Create Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/4e64cc7e7330a6b14239d9ffbdefb9f30b18767c"
+        },
+        {
+          "sha": "d1db7b2e251585d2be3af219d898a3dfe5fcacd7",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-06-18T00:17:05+05:30",
+          "message": "Update Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/d1db7b2e251585d2be3af219d898a3dfe5fcacd7"
+        }
+      ],
+      "2026-W26": [
+        {
+          "sha": "7218ff6c356f7a5cfe38b143ba6e9ea3eff2957c",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-06-22T00:16:18+05:30",
+          "message": "Update Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/7218ff6c356f7a5cfe38b143ba6e9ea3eff2957c"
+        },
+        {
+          "sha": "9b8cd6ee8d21d20f99245719d9a36f2f3bc7b2b8",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-06-24T00:33:01+05:30",
+          "message": "Update Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/9b8cd6ee8d21d20f99245719d9a36f2f3bc7b2b8"
+        },
+        {
+          "sha": "96806b6503cb91d90fb46da7003ae007ed810e41",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-06-24T22:25:45+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/96806b6503cb91d90fb46da7003ae007ed810e41"
+        }
+      ],
+      "2026-W27": [
+        {
+          "sha": "5681d9cdbdd69fc7296dc9a00a65f4fb9dfcb244",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-06-29T13:49:23+05:30",
+          "message": "Update README.md",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/5681d9cdbdd69fc7296dc9a00a65f4fb9dfcb244"
+        },
+        {
+          "sha": "97f9dd402bed50b3f6155dce956b57020eb9adb6",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-06-29T13:52:36+05:30",
+          "message": "Add visitor count badge to README",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/97f9dd402bed50b3f6155dce956b57020eb9adb6"
+        },
+        {
+          "sha": "aea4777f7ce0cc03fa74ade6ea0a80e39276666a",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-06-29T13:53:10+05:30",
+          "message": "Update visitor count image link in README.md",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/aea4777f7ce0cc03fa74ade6ea0a80e39276666a"
+        }
+      ],
+      "2026-W28": [
+        {
+          "sha": "73c241b53ae85654f2dc836539607f5c526c2474",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-07-06T22:02:23+05:30",
+          "message": "Update Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/73c241b53ae85654f2dc836539607f5c526c2474"
+        },
+        {
+          "sha": "9129dd3636ca10c072a0a077a699c267d4aee0a6",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-07-07T20:24:58+05:30",
+          "message": "Update Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/9129dd3636ca10c072a0a077a699c267d4aee0a6"
+        },
+        {
+          "sha": "f95542742f161bbf69bc1739737ec42d752940c0",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-07-08T13:18:57+05:30",
+          "message": "Update Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/f95542742f161bbf69bc1739737ec42d752940c0"
+        }
+      ],
+      "2026-W29": [
+        {
+          "sha": "92e6f8189ab970c6575010a9cd69e671c766c6a6",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-07-13T20:03:07+05:30",
+          "message": "Add resume requirements and sections",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/92e6f8189ab970c6575010a9cd69e671c766c6a6"
+        },
+        {
+          "sha": "aef0d78b501d46eb1e72f5050224c648bba8981b",
+          "repository": "shaaravraghu/Notepad",
+          "timestamp": "2026-07-14T22:57:41+05:30",
+          "message": "Update Resume_Requirements.txt",
+          "url": "https://github.com/shaaravraghu/Notepad/commit/aef0d78b501d46eb1e72f5050224c648bba8981b"
+        },
+        {
+          "sha": "66f44b4723cf28561a01bee166a711b23593123f",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-07-15T19:57:11+05:30",
+          "message": "Update Novel.tex",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/66f44b4723cf28561a01bee166a711b23593123f"
+        }
+      ],
+      "2026-W30": [
+        {
+          "sha": "c008a5ba1201a0a39cb81579f122a2f111100edb",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-07-20T02:53:15+05:30",
+          "message": "Update README.md with GitHub stats images",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/c008a5ba1201a0a39cb81579f122a2f111100edb"
+        },
+        {
+          "sha": "8876a0d5d4b7c39a0f5d884e5e9bfcc47518bbaa",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-07-21T03:20:12+05:30",
+          "message": "Update font stack in Novel.tex per editorial brief",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/8876a0d5d4b7c39a0f5d884e5e9bfcc47518bbaa"
+        },
+        {
+          "sha": "87b7258eb37d1e2d1c692d22e7905d93d414ebc9",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-07-22T15:15:53+05:30",
+          "message": "Expand README header with additional lines",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/87b7258eb37d1e2d1c692d22e7905d93d414ebc9"
+        }
+      ],
+      "2026-W31": [
+        {
+          "sha": "bdd39f87f55ed8b65385e212f078366c16e9f51b",
+          "repository": "shaaravraghu/DSA",
+          "timestamp": "2026-07-27T11:54:11+05:30",
+          "message": "Create Hashing.cpp",
+          "url": "https://github.com/shaaravraghu/DSA/commit/bdd39f87f55ed8b65385e212f078366c16e9f51b"
+        },
+        {
+          "sha": "6e0232f2f60ab1f2abdc5cb75861bb7f585eb5c1",
+          "repository": "shaaravraghu/DSA",
+          "timestamp": "2026-07-27T12:04:12+05:30",
+          "message": "Update Hashing.cpp",
+          "url": "https://github.com/shaaravraghu/DSA/commit/6e0232f2f60ab1f2abdc5cb75861bb7f585eb5c1"
+        },
+        {
+          "sha": "27e1f0c430b136a88c2eb992af5377e90d381bc0",
+          "repository": "shaaravraghu/Applications",
+          "timestamp": "2026-07-27T15:58:52+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/Applications/commit/27e1f0c430b136a88c2eb992af5377e90d381bc0"
+        }
+      ],
+      "2026-W32": [
+        {
+          "sha": "5e10be1724e9743b131bcf05f340fc7d5b3c6afc",
+          "repository": "shaaravraghu/DSA",
+          "timestamp": "2026-08-03T10:34:29+05:30",
+          "message": "Update Two_Pointers.cpp",
+          "url": "https://github.com/shaaravraghu/DSA/commit/5e10be1724e9743b131bcf05f340fc7d5b3c6afc"
+        },
+        {
+          "sha": "407ae373d41340409c29e042873b003191fcf76a",
+          "repository": "shaaravraghu/DSA",
+          "timestamp": "2026-08-03T10:57:11+05:30",
+          "message": "Update Two_Pointers.cpp",
+          "url": "https://github.com/shaaravraghu/DSA/commit/407ae373d41340409c29e042873b003191fcf76a"
+        },
+        {
+          "sha": "82607a83b99d4580aa8afaa527676a09042ca141",
+          "repository": "shaaravraghu/DSA",
+          "timestamp": "2026-08-03T11:15:42+05:30",
+          "message": "Add 3Sum closest value algorithm",
+          "url": "https://github.com/shaaravraghu/DSA/commit/82607a83b99d4580aa8afaa527676a09042ca141"
+        }
+      ],
+      "2026-W33": [
+        {
+          "sha": "72b6ece8c97070297b2e9b03d1db62f1f86271c7",
+          "repository": "shaaravraghu/Python_Syntax",
+          "timestamp": "2026-08-10T10:11:47+05:30",
+          "message": "Document input patterns in Basic.py",
+          "url": "https://github.com/shaaravraghu/Python_Syntax/commit/72b6ece8c97070297b2e9b03d1db62f1f86271c7"
+        },
+        {
+          "sha": "32d12fc01d2c3f2e9a1e0eb0b24cf5f467da0599",
+          "repository": "shaaravraghu/Python_Syntax",
+          "timestamp": "2026-08-10T10:12:14+05:30",
+          "message": "Document input patterns in Basic.py",
+          "url": "https://github.com/shaaravraghu/Python_Syntax/commit/32d12fc01d2c3f2e9a1e0eb0b24cf5f467da0599"
+        },
+        {
+          "sha": "d2b036ae23ab26def379d1bea53ac0858aaa0edd",
+          "repository": "shaaravraghu/Python_Syntax",
+          "timestamp": "2026-08-10T10:14:55+05:30",
+          "message": "arithmetic operators in Basic.py",
+          "url": "https://github.com/shaaravraghu/Python_Syntax/commit/d2b036ae23ab26def379d1bea53ac0858aaa0edd"
+        }
+      ],
+      "2026-W34": [
+        {
+          "sha": "f0335fb5d484bfa66868a88c86132e9ce199e054",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-08-17T16:39:36+05:30",
+          "message": "Update README.md",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/f0335fb5d484bfa66868a88c86132e9ce199e054"
+        },
+        {
+          "sha": "38ebc81a4a239f5c9d3d04524b253c2188b28e36",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-08-17T18:48:30+05:30",
+          "message": "Update README.md",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/38ebc81a4a239f5c9d3d04524b253c2188b28e36"
+        },
+        {
+          "sha": "a9a95a41fd5da328277b549df351922e14859f1c",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-08-17T18:49:02+05:30",
+          "message": "Update README to emphasize open source support",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/a9a95a41fd5da328277b549df351922e14859f1c"
+        }
+      ],
+      "2026-W35": [
+        {
+          "sha": "ef29e7065e202bbdb1efcaf1391bfc5740a34ec4",
+          "repository": "shaaravraghu/SIH_MathWorks_2026",
+          "timestamp": "2026-08-24T22:22:46+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/SIH_MathWorks_2026/commit/ef29e7065e202bbdb1efcaf1391bfc5740a34ec4"
+        },
+        {
+          "sha": "3cc3886757727abf7226f689df7a71a10ee80e0a",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-08-25T13:11:21+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/3cc3886757727abf7226f689df7a71a10ee80e0a"
+        },
+        {
+          "sha": "bf51655f02ac4c4ec9cc77c9d750c88d9851c6bd",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-08-25T13:11:40+05:30",
+          "message": "Create 3.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/bf51655f02ac4c4ec9cc77c9d750c88d9851c6bd"
+        }
+      ],
+      "2026-W36": [
+        {
+          "sha": "d846a205ae4a3f2be126d5fc2ed7acc387b4feaf",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-08-31T11:10:00+05:30",
+          "message": "Create 34.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/d846a205ae4a3f2be126d5fc2ed7acc387b4feaf"
+        },
+        {
+          "sha": "9e0dc6644206ca76a78fc31b4be23005c65be957",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-08-31T19:37:23+05:30",
+          "message": "Implement multiplication method in Solution class",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/9e0dc6644206ca76a78fc31b4be23005c65be957"
+        },
+        {
+          "sha": "079dd5114fcdfb7dacd07338795e6f115ad3346c",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-08-31T19:37:58+05:30",
+          "message": "43.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/079dd5114fcdfb7dacd07338795e6f115ad3346c"
+        }
+      ],
+      "2026-W37": [
+        {
+          "sha": "f75604f7745832977e70afd813020bc7c128ab06",
+          "repository": "shaaravraghu/Computer_Networks_Lab",
+          "timestamp": "2026-09-07T00:15:11+05:30",
+          "message": "Update Application_Layer.txt",
+          "url": "https://github.com/shaaravraghu/Computer_Networks_Lab/commit/f75604f7745832977e70afd813020bc7c128ab06"
+        },
+        {
+          "sha": "035f260e2b0a89c7aeeb7176614e26d5f28f8c9e",
+          "repository": "shaaravraghu/Computer_Networks_Lab",
+          "timestamp": "2026-09-07T00:25:53+05:30",
+          "message": "Update Application_Layer.txt",
+          "url": "https://github.com/shaaravraghu/Computer_Networks_Lab/commit/035f260e2b0a89c7aeeb7176614e26d5f28f8c9e"
+        },
+        {
+          "sha": "f3ae8bcec8db92e5fa1e48da88c726539b1c8fc3",
+          "repository": "shaaravraghu/Computer_Networks_Lab",
+          "timestamp": "2026-09-07T01:12:02+05:30",
+          "message": "Document transport layer functions and reliability mechanisms",
+          "url": "https://github.com/shaaravraghu/Computer_Networks_Lab/commit/f3ae8bcec8db92e5fa1e48da88c726539b1c8fc3"
+        }
+      ],
+      "2026-W38": [
+        {
+          "sha": "374cb814d6b7be1a7e16f0c0928a1f7454711122",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-09-16T19:32:23+05:30",
+          "message": "Create 97.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/374cb814d6b7be1a7e16f0c0928a1f7454711122"
+        },
+        {
+          "sha": "48f327554b6be70084b0a621b2c1cce0b60911d8",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-09-16T19:32:42+05:30",
+          "message": "Create 97.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/48f327554b6be70084b0a621b2c1cce0b60911d8"
+        },
+        {
+          "sha": "99fd67500f2a18207a89967d486e00e61c407028",
+          "repository": "shaaravraghu/DBMS_Assignment",
+          "timestamp": "2026-09-18T10:30:00+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/DBMS_Assignment/commit/99fd67500f2a18207a89967d486e00e61c407028"
+        }
+      ],
+      "2026-W39": [
+        {
+          "sha": "a5bdeef9ce6b1cc872e8718b3d41f3a867675750",
+          "repository": "shaaravraghu/SIH_MathWorks_2026",
+          "timestamp": "2026-09-21T20:44:30+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/SIH_MathWorks_2026/commit/a5bdeef9ce6b1cc872e8718b3d41f3a867675750"
+        },
+        {
+          "sha": "df025926f3cb37198b95c4849a9e701bea8ba41f",
+          "repository": "shaaravraghu/SIH_MathWorks_2026",
+          "timestamp": "2026-09-21T20:46:05+05:30",
+          "message": "Added PPT",
+          "url": "https://github.com/shaaravraghu/SIH_MathWorks_2026/commit/df025926f3cb37198b95c4849a9e701bea8ba41f"
+        },
+        {
+          "sha": "94324c7d943490c9fe056296b0987944559c5c56",
+          "repository": "shaaravraghu/SIH_MathWorks_2026",
+          "timestamp": "2026-09-22T11:53:02+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/SIH_MathWorks_2026/commit/94324c7d943490c9fe056296b0987944559c5c56"
+        }
+      ],
+      "2026-W40": [
+        {
+          "sha": "5a14c0a37aa28a3cc923a14bb3e19b16cf553d2f",
+          "repository": "shaaravraghu/whats-new-in-AI-today",
+          "timestamp": "2026-09-28T00:53:13+05:30",
+          "message": "Document AirLLM 70B inference on 4GB GPU",
+          "url": "https://github.com/shaaravraghu/whats-new-in-AI-today/commit/5a14c0a37aa28a3cc923a14bb3e19b16cf553d2f"
+        },
+        {
+          "sha": "1dbca69512fb105fbd339e4f99c2ccfc064728e4",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-09-28T00:54:31+05:30",
+          "message": "Add Instagram reel link to Lailaa_Editz_Reel_Link.txt",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/1dbca69512fb105fbd339e4f99c2ccfc064728e4"
+        },
+        {
+          "sha": "a9c33829d170b34f321f739b9e4c0b80bf317b59",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-09-28T01:00:00+05:30",
+          "message": "Save enna.bro_2813 reel directly",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/a9c33829d170b34f321f739b9e4c0b80bf317b59"
+        }
+      ],
+      "2026-W41": [
+        {
+          "sha": "1e2c34e076389fd15e09325b8fc65402ad30056b",
+          "repository": "shaaravraghu/Get_Hired_in_2026",
+          "timestamp": "2026-10-05T01:50:20+05:30",
+          "message": "Add interactive developer portfolio inspiration",
+          "url": "https://github.com/shaaravraghu/Get_Hired_in_2026/commit/1e2c34e076389fd15e09325b8fc65402ad30056b"
+        },
+        {
+          "sha": "43d760a44e07a7d9c91b2c033118f28d0a06b582",
+          "repository": "shaaravraghu/whats-new-in-AI-today",
+          "timestamp": "2026-10-05T01:52:50+05:30",
+          "message": "Add AI cursor-tracking portfolio hero workflow",
+          "url": "https://github.com/shaaravraghu/whats-new-in-AI-today/commit/43d760a44e07a7d9c91b2c033118f28d0a06b582"
+        },
+        {
+          "sha": "3379ac5c614c43fd30b836a821ee030ae029e8ae",
+          "repository": "shaaravraghu/whats-new-in-AI-today",
+          "timestamp": "2026-10-05T01:53:21+05:30",
+          "message": "Add portfolio hero workflow to monthly folder",
+          "url": "https://github.com/shaaravraghu/whats-new-in-AI-today/commit/3379ac5c614c43fd30b836a821ee030ae029e8ae"
+        }
+      ],
+      "2026-W42": [
+        {
+          "sha": "efa6310f0b4abd9f48112f73c90f41788c947038",
+          "repository": "shaaravraghu/Get_Hired_in_2026",
+          "timestamp": "2026-10-12T06:26:53+05:30",
+          "message": "Add DevOps learning checklist from Techbabecodes",
+          "url": "https://github.com/shaaravraghu/Get_Hired_in_2026/commit/efa6310f0b4abd9f48112f73c90f41788c947038"
+        },
+        {
+          "sha": "be274ceec624f03802869dcba312c151e50f341d",
+          "repository": "shaaravraghu/PickaBook",
+          "timestamp": "2026-10-12T21:00:41+05:30",
+          "message": "Update Businesses_of_the_21st_Century.txt",
+          "url": "https://github.com/shaaravraghu/PickaBook/commit/be274ceec624f03802869dcba312c151e50f341d"
+        },
+        {
+          "sha": "19a0fa5114860158ba7d46c3ea871fafdb0e81d3",
+          "repository": "shaaravraghu/Random_Motivation_Quotes",
+          "timestamp": "2026-10-12T23:23:09+05:30",
+          "message": "Append four New York motivation posts from Bydariy",
+          "url": "https://github.com/shaaravraghu/Random_Motivation_Quotes/commit/19a0fa5114860158ba7d46c3ea871fafdb0e81d3"
+        }
+      ],
+      "2026-W43": [
+        {
+          "sha": "f78ea6ba36dc8ef33bbce9b10aaa555e3824f4a7",
+          "repository": "shaaravraghu/whats-new-in-AI-today",
+          "timestamp": "2026-10-19T02:07:55+05:30",
+          "message": "Add Wan2GP AI video studio notes from siddhantt.ai screenshot",
+          "url": "https://github.com/shaaravraghu/whats-new-in-AI-today/commit/f78ea6ba36dc8ef33bbce9b10aaa555e3824f4a7"
+        },
+        {
+          "sha": "f86faeb8887da4db3ea277f72e73ed6e1485087e",
+          "repository": "shaaravraghu/whats-new-in-AI-today",
+          "timestamp": "2026-10-19T10:09:14+05:30",
+          "message": "Add open-source AI tool alternatives reel notes - rahuliyer.ai",
+          "url": "https://github.com/shaaravraghu/whats-new-in-AI-today/commit/f86faeb8887da4db3ea277f72e73ed6e1485087e"
+        },
+        {
+          "sha": "5e27e82c493014bd97c1744c9dff78eadd9bfa2f",
+          "repository": "shaaravraghu/whats-new-in-AI-today",
+          "timestamp": "2026-10-19T10:12:59+05:30",
+          "message": "Add Mirofish AI social simulation reel notes - rahuliyer.ai",
+          "url": "https://github.com/shaaravraghu/whats-new-in-AI-today/commit/5e27e82c493014bd97c1744c9dff78eadd9bfa2f"
+        }
+      ],
+      "2026-W44": [
+        {
+          "sha": "04ef5d9b6405d61f72d9050d3ca5477ff49e9d50",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-10-26T02:45:42+05:30",
+          "message": "Log @ritikwhofilms post: protecting loving respecting her quote",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/04ef5d9b6405d61f72d9050d3ca5477ff49e9d50"
+        },
+        {
+          "sha": "f935cdcff0c6ae4d768503cfef2dee9a8c4e3d58",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-10-26T15:33:59+05:30",
+          "message": "Create 334.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/f935cdcff0c6ae4d768503cfef2dee9a8c4e3d58"
+        },
+        {
+          "sha": "db4a8621f34440f532ec9b0201510be013c9baee",
+          "repository": "shaaravraghu/LeetCode",
+          "timestamp": "2026-10-26T15:34:24+05:30",
+          "message": "Create 334.py",
+          "url": "https://github.com/shaaravraghu/LeetCode/commit/db4a8621f34440f532ec9b0201510be013c9baee"
+        }
+      ],
+      "2026-W45": [
+        {
+          "sha": "a49aef253b7ba9b58de937c8d17f835085b8f7fd",
+          "repository": "shaaravraghu/PARI-GP",
+          "timestamp": "2026-11-02T11:07:29+05:30",
+          "message": "Initial commit",
+          "url": "https://github.com/shaaravraghu/PARI-GP/commit/a49aef253b7ba9b58de937c8d17f835085b8f7fd"
+        },
+        {
+          "sha": "6182bbd5f39a4a47894d554bc3955b399905fc79",
+          "repository": "shaaravraghu/PARI-GP",
+          "timestamp": "2026-11-02T11:14:07+05:30",
+          "message": "Create Arithmetic_Operators.gp",
+          "url": "https://github.com/shaaravraghu/PARI-GP/commit/6182bbd5f39a4a47894d554bc3955b399905fc79"
+        },
+        {
+          "sha": "fdda504bc2a1b46186798aa9e91b3dcaf5a3c72d",
+          "repository": "shaaravraghu/PARI-GP",
+          "timestamp": "2026-11-02T11:16:07+05:30",
+          "message": "Create Arithmetic_Operators.gp",
+          "url": "https://github.com/shaaravraghu/PARI-GP/commit/fdda504bc2a1b46186798aa9e91b3dcaf5a3c72d"
+        }
+      ],
+      "2026-W46": [
+        {
+          "sha": "813d3ad648aa4f75676b380af0d0391d8b10c93b",
+          "repository": "shaaravraghu/Computer_Networks_Lab",
+          "timestamp": "2026-11-09T19:37:24+05:30",
+          "message": "Update Network_Layer.txt",
+          "url": "https://github.com/shaaravraghu/Computer_Networks_Lab/commit/813d3ad648aa4f75676b380af0d0391d8b10c93b"
+        },
+        {
+          "sha": "0d1653573f07ad47d07415f4f594dc677ccfaf73",
+          "repository": "shaaravraghu/Computer_Networks_Lab",
+          "timestamp": "2026-11-09T19:37:55+05:30",
+          "message": "Update Network_Layer.txt",
+          "url": "https://github.com/shaaravraghu/Computer_Networks_Lab/commit/0d1653573f07ad47d07415f4f594dc677ccfaf73"
+        },
+        {
+          "sha": "b54d5e843d71d1ab9f0e800b1fc9b56d57148d3a",
+          "repository": "shaaravraghu/Computer_Networks_Lab",
+          "timestamp": "2026-11-09T19:50:42+05:30",
+          "message": "Update Network_Layer.txt",
+          "url": "https://github.com/shaaravraghu/Computer_Networks_Lab/commit/b54d5e843d71d1ab9f0e800b1fc9b56d57148d3a"
+        }
+      ],
+      "2026-W47": [
+        {
+          "sha": "f4ad39ffeade23aa3a0c8158a3cdfd987e581b91",
+          "repository": "shaaravraghu/LinkedIn_Saved",
+          "timestamp": "2026-11-16T03:16:46+05:30",
+          "message": "Add ISTC Mock Trading Simulation 2 date poll archive (Nov 16, 2026)",
+          "url": "https://github.com/shaaravraghu/LinkedIn_Saved/commit/f4ad39ffeade23aa3a0c8158a3cdfd987e581b91"
+        },
+        {
+          "sha": "9e4b22cff72341e2dcd80d62dfee88158bb18891",
+          "repository": "shaaravraghu/LinkedIn_Saved",
+          "timestamp": "2026-11-17T03:17:51+05:30",
+          "message": "Add Lightcone Research Fellowship archive (Nov 17, 2026)",
+          "url": "https://github.com/shaaravraghu/LinkedIn_Saved/commit/9e4b22cff72341e2dcd80d62dfee88158bb18891"
+        },
+        {
+          "sha": "aa70cd417a64b71cf9a8e6d1913c01c32cd1bc4b",
+          "repository": "shaaravraghu/LinkedIn_Saved",
+          "timestamp": "2026-11-17T03:18:55+05:30",
+          "message": "Add Defend the Data Centre hackathon archive (Nov 17, 2026)",
+          "url": "https://github.com/shaaravraghu/LinkedIn_Saved/commit/aa70cd417a64b71cf9a8e6d1913c01c32cd1bc4b"
+        }
+      ],
+      "2026-W48": [
+        {
+          "sha": "5bdc1b9f4197239ab88d01eaf8749934fe94b68e",
+          "repository": "shaaravraghu/QuantQuestions.io",
+          "timestamp": "2026-11-23T21:06:15+05:30",
+          "message": "Create Red Blue Equality",
+          "url": "https://github.com/shaaravraghu/QuantQuestions.io/commit/5bdc1b9f4197239ab88d01eaf8749934fe94b68e"
+        },
+        {
+          "sha": "54f47f5060fe38ff09e1223cc7523ab78ec67c45",
+          "repository": "shaaravraghu/QuantQuestions.io",
+          "timestamp": "2026-11-23T21:06:43+05:30",
+          "message": "Create Red Blue Equality",
+          "url": "https://github.com/shaaravraghu/QuantQuestions.io/commit/54f47f5060fe38ff09e1223cc7523ab78ec67c45"
+        },
+        {
+          "sha": "6874c5657d64e1488f411b7d656d686371f9bff4",
+          "repository": "shaaravraghu/QuantQuestions.io",
+          "timestamp": "2026-11-23T21:12:58+05:30",
+          "message": "Create Life Support",
+          "url": "https://github.com/shaaravraghu/QuantQuestions.io/commit/6874c5657d64e1488f411b7d656d686371f9bff4"
+        }
+      ],
+      "2026-W49": [
+        {
+          "sha": "2bd6b383a578179c9ac7d242a480ca1ff2f30641",
+          "repository": "shaaravraghu/LinkedIn_Saved",
+          "timestamp": "2026-11-30T03:16:56+05:30",
+          "message": "Add 2026-11-21 Aman Kharwal 9 AI research internships listicle",
+          "url": "https://github.com/shaaravraghu/LinkedIn_Saved/commit/2bd6b383a578179c9ac7d242a480ca1ff2f30641"
+        },
+        {
+          "sha": "082f43ba140220621454777519730c8900aa693e",
+          "repository": "shaaravraghu/LinkedIn_Saved",
+          "timestamp": "2026-11-30T03:17:47+05:30",
+          "message": "Add micro1 AI Project Associate opportunity details",
+          "url": "https://github.com/shaaravraghu/LinkedIn_Saved/commit/082f43ba140220621454777519730c8900aa693e"
+        },
+        {
+          "sha": "0fd90aaad6c81655133f66cd8428156480a87cc5",
+          "repository": "shaaravraghu/Instinct",
+          "timestamp": "2026-11-30T08:54:18+05:30",
+          "message": "Add Nov 16-22 weekly log entry to biotin",
+          "url": "https://github.com/shaaravraghu/Instinct/commit/0fd90aaad6c81655133f66cd8428156480a87cc5"
+        }
+      ],
+      "2026-W50": [
+        {
+          "sha": "8fb2fafe0d1dfe84917d0c2ef4bc863c8cd3fdfc",
+          "repository": "shaaravraghu/Instinct",
+          "timestamp": "2026-12-07T09:25:53+05:30",
+          "message": "Add Nov 30-Dec 6 weekly log entry to biotin",
+          "url": "https://github.com/shaaravraghu/Instinct/commit/8fb2fafe0d1dfe84917d0c2ef4bc863c8cd3fdfc"
+        },
+        {
+          "sha": "4a5445692d9b4131f06e7c7d939fd24639f9deb6",
+          "repository": "shaaravraghu/Instinct",
+          "timestamp": "2026-12-07T09:26:42+05:30",
+          "message": "Add Nov 30-Dec 6 weekly log entry to book-reading",
+          "url": "https://github.com/shaaravraghu/Instinct/commit/4a5445692d9b4131f06e7c7d939fd24639f9deb6"
+        },
+        {
+          "sha": "8a9dbbe1f5908fd248a21403a5a667524f46b993",
+          "repository": "shaaravraghu/Instinct",
+          "timestamp": "2026-12-07T09:27:19+05:30",
+          "message": "Add Nov 30-Dec 6 weekly log entry to hostel-snack",
+          "url": "https://github.com/shaaravraghu/Instinct/commit/8a9dbbe1f5908fd248a21403a5a667524f46b993"
+        }
+      ],
+      "2026-W51": [
+        {
+          "sha": "da2c62ff6cd35e73c673a64b696da5f87cd729d3",
+          "repository": "shaaravraghu/Instinct",
+          "timestamp": "2026-12-20T22:28:31+05:30",
+          "message": "Add Dec 14-20 weekly log entry to biotin",
+          "url": "https://github.com/shaaravraghu/Instinct/commit/da2c62ff6cd35e73c673a64b696da5f87cd729d3"
+        },
+        {
+          "sha": "efbe3410d906852a22ec2e6031342353db75d5b3",
+          "repository": "shaaravraghu/Instinct",
+          "timestamp": "2026-12-20T22:28:43+05:30",
+          "message": "Add Dec 14-20 weekly log entry to book-reading",
+          "url": "https://github.com/shaaravraghu/Instinct/commit/efbe3410d906852a22ec2e6031342353db75d5b3"
+        },
+        {
+          "sha": "8fee76419a52bcca002c3442be9a5574ed25dc17",
+          "repository": "shaaravraghu/Instinct",
+          "timestamp": "2026-12-20T22:28:55+05:30",
+          "message": "Add December 14-20, 2026 weekly class schedule entry",
+          "url": "https://github.com/shaaravraghu/Instinct/commit/8fee76419a52bcca002c3442be9a5574ed25dc17"
+        }
+      ],
+      "2026-W52": [
+        {
+          "sha": "55b47cb85441896aa3b324bf31d305ab9264062c",
+          "repository": "shaaravraghu/Dvi",
+          "timestamp": "2026-12-21T23:09:35+05:30",
+          "message": "Update print statement from 'Hello' to 'Goodbye'",
+          "url": "https://github.com/shaaravraghu/Dvi/commit/55b47cb85441896aa3b324bf31d305ab9264062c"
+        },
+        {
+          "sha": "80f7930c3245655a3ccc867fc4029376e9e08267",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-12-22T14:19:34+05:30",
+          "message": "Update Contribution_3D.yml",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/80f7930c3245655a3ccc867fc4029376e9e08267"
+        },
+        {
+          "sha": "de26bb7c4fe9d981bccdd47149e13b08e3e6dc2a",
+          "repository": "shaaravraghu/shaaravraghu",
+          "timestamp": "2026-12-22T14:20:24+05:30",
+          "message": "Add files via upload",
+          "url": "https://github.com/shaaravraghu/shaaravraghu/commit/de26bb7c4fe9d981bccdd47149e13b08e3e6dc2a"
+        }
+      ]
+    }
   },
   "activity_burst_5min": {
     "period_days": "all_archived",
     "bucket_minutes": 5,
-    "total_buckets": 0,
-    "active_buckets": 0,
-    "max_commits_in_5min": 0,
-    "average_commits_per_active_bucket": 0,
-    "top_bursts": []
+    "total_buckets": 25920,
+    "active_buckets": 1503,
+    "max_commits_in_5min": 28,
+    "average_commits_per_active_bucket": 2.29,
+    "top_bursts": [
+      {
+        "timestamp": "2026-11-25T15:50:00+05:30",
+        "commits": 28
+      },
+      {
+        "timestamp": "2026-10-25T22:40:00+05:30",
+        "commits": 25
+      },
+      {
+        "timestamp": "2026-12-20T22:30:00+05:30",
+        "commits": 25
+      },
+      {
+        "timestamp": "2026-11-01T22:40:00+05:30",
+        "commits": 23
+      },
+      {
+        "timestamp": "2026-05-16T01:20:00+05:30",
+        "commits": 20
+      },
+      {
+        "timestamp": "2026-10-18T22:30:00+05:30",
+        "commits": 20
+      },
+      {
+        "timestamp": "2026-10-04T22:30:00+05:30",
+        "commits": 19
+      },
+      {
+        "timestamp": "2026-12-13T22:55:00+05:30",
+        "commits": 19
+      },
+      {
+        "timestamp": "2026-09-27T18:50:00+05:30",
+        "commits": 18
+      },
+      {
+        "timestamp": "2026-12-13T23:00:00+05:30",
+        "commits": 17
+      }
+    ]
   }
 }
