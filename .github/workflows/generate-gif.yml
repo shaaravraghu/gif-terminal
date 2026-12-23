@@ -17,12 +17,16 @@ on:
   push:
     branches:
       - main
+    paths-ignore:
+      - 'output.gif'
+      - 'assets/github_stats.json'
+      - 'assets/commit_archive.json'
       
 permissions:
   contents: write
 
 concurrency:
-  group: generate-terminal-gif
+  group: terminal-gif-pipeline
   cancel-in-progress: false
 
 jobs:
