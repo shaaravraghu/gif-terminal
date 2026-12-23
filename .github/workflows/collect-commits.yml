@@ -37,21 +37,21 @@ jobs:
       - name: Collect commits
         env:
           GITHUB_TOKEN: \${{ secrets.STATS_TOKEN }}
-          GITHUB_USERNAME: \${{ github.repository_owner }}
+          GITHUB_USERNAME: \shaaravraghu
           COMMIT_BACKFILL_DAYS: '3650'
         run: python3 collect_commits.py
 
       - name: Calculate analytics from cumulative archive
         env:
           GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
-          GITHUB_USERNAME: ${{ github.repository_owner }}
+          GITHUB_USERNAME: shaaravraghu
         run: python3 fetch_github_stats.py
 
       - name: Generate terminal GIF
         env:
           GITHUB_TOKEN: \${{ secrets.STATS_TOKEN }}
-          GITHUB_USERNAME: \${{ github.repository_owner }}
-          GITHUB_REPOSITORY_OWNER: \${{ github.repository_owner }}
+          GITHUB_USERNAME: \shaaravraghu
+          GITHUB_REPOSITORY_OWNER: \shaaravraghu
           THEME: \${{ vars.THEME || 'default' }}
           WALLPAPER: ${{ vars.WALLPAPER || '' }}
           SKIP_STATS_FETCH: '1'
