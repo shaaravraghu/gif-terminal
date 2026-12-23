@@ -73,7 +73,7 @@ def search_window(session, start, end):
         total = payload.get("total_count", 0)
         if page * PAGE_SIZE >= min(total, MAX_SEARCH_PAGES * PAGE_SIZE) or len(items) < PAGE_SIZE:
             break
-        time.sleep(0.25)
+        time.sleep(2.1)
     if payload.get("total_count", 0) > MAX_SEARCH_PAGES * PAGE_SIZE:
         print(
             f"WARNING: {start.date()}..{end.date()} exceeds the 1,000-result search cap.",
@@ -127,7 +127,7 @@ def main():
                 existing[sha] = record
                 added += 1
         cursor = window_end
-        time.sleep(0.25)
+        time.sleep(2.1)
 
     archive["last_updated"] = now.isoformat().replace("+00:00", "Z")
     archive["last_successful_collection"] = now.isoformat().replace("+00:00", "Z")
