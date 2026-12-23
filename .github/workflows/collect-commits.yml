@@ -36,8 +36,14 @@ jobs:
         env:
           GITHUB_TOKEN: \${{ secrets.STATS_TOKEN }}
           GITHUB_USERNAME: \${{ github.repository_owner }}
-          COMMIT_BACKFILL_DAYS: '365'
+          COMMIT_BACKFILL_DAYS: '3650'
         run: python3 collect_commits.py
+
+      - name: Calculate analytics from cumulative archive
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python3 fetch_github_stats.py
 
       - name: Generate terminal GIF
         env:
