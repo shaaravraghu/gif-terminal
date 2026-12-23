@@ -1,0 +1,49 @@
+name: Daily Commit Archive
+
+on:
+  schedule:
+    - cron: '30 0 * * *' # 06:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-archive
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: \${{ github.token }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Collect commits
+        env:
+          GITHUB_TOKEN: \${{ secrets.STATS_TOKEN }}
+          GITHUB_USERNAME: \${{ github.repository_owner }}
+          COMMIT_BACKFILL_DAYS: '365'
+        run: python3 collect_commits.py
+
+      - name: Commit archive
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          git add assets/commit_archive.json
+          if git diff --cached --quiet; then
+            echo "Archive unchanged."
+            exit 0
+          fi
+          git commit -m "Update cumulative commit archive [skip ci]"
+          git push origin HEAD:main
