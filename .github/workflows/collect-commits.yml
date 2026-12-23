@@ -1,4 +1,4 @@
-name: Daily Commit Archive
+name: Daily Commit Archive and Terminal GIF
 
 on:
   schedule:
@@ -9,11 +9,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: commit-archive
+  group: commit-archive-and-gif
   cancel-in-progress: false
 
 jobs:
-  collect:
+  collect-and-render:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -26,8 +26,11 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install FFmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
       - name: Install dependencies
-        run: pip install requests
+        run: pip install github-readme-terminal requests python-dotenv Pillow qrcode[pil]
 
       - name: Collect commits
         env:
@@ -36,14 +39,28 @@ jobs:
           COMMIT_BACKFILL_DAYS: '365'
         run: python3 collect_commits.py
 
-      - name: Commit archive
+      - name: Generate terminal GIF
+        env:
+          GITHUB_TOKEN: \${{ secrets.STATS_TOKEN }}
+          GITHUB_USERNAME: \${{ github.repository_owner }}
+          GITHUB_REPOSITORY_OWNER: \${{ github.repository_owner }}
+          THEME: \${{ vars.THEME || 'default' }}
+          WALLPAPER: \${{ vars.WALLPAPER || '' }}
+        run: |
+          case "$THEME" in
+            debian)  python3 generate_debian.py ;;
+            default) python3 generate_with_stats.py ;;
+            *)       python3 generate_liquid_glass.py ;;
+          esac
+
+      - name: Commit archive, statistics and GIF
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email 'github-actions[bot]@users.noreply.github.com'
-          git add assets/commit_archive.json
+          git add assets/commit_archive.json assets/github_stats.json output.gif
           if git diff --cached --quiet; then
-            echo "Archive unchanged."
+            echo "No changes to commit."
             exit 0
           fi
-          git commit -m "Update cumulative commit archive [skip ci]"
+          git commit -m "Update commit archive and terminal GIF [skip ci]"
           git push origin HEAD:main
