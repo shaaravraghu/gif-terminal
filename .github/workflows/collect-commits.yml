@@ -19,7 +19,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          token: \${{ github.token }}
+          ref: main
+          persist-credentials: true
+          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -51,7 +53,8 @@ jobs:
           GITHUB_USERNAME: \${{ github.repository_owner }}
           GITHUB_REPOSITORY_OWNER: \${{ github.repository_owner }}
           THEME: \${{ vars.THEME || 'default' }}
-          WALLPAPER: \${{ vars.WALLPAPER || '' }}
+          WALLPAPER: ${{ vars.WALLPAPER || '' }}
+          SKIP_STATS_FETCH: '1'
         run: |
           case "$THEME" in
             debian)  python3 generate_debian.py ;;
