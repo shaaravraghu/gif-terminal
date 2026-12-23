@@ -2,7 +2,7 @@ name: Daily Commit Archive and Terminal GIF
 
 on:
   schedule:
-    - cron: '30 0 * * *' # 06:00 IST
+    - cron: '50 21 * * *' # 03:20 IST every day
   workflow_dispatch:
 
 permissions:
