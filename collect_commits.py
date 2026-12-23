@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 import requests
 
 TOKEN = os.environ.get("GITHUB_TOKEN")
-USERNAME = os.environ.get("GITHUB_USERNAME")
+USERNAME = (os.environ.get("GITHUB_USERNAME") or "").strip()
 ARCHIVE_PATH = Path("assets/commit_archive.json")
 API = "https://api.github.com"
 IST = ZoneInfo("Asia/Kolkata")
@@ -89,8 +89,13 @@ def main():
     ARCHIVE_PATH.parent.mkdir(parents=True, exist_ok=True)
     if ARCHIVE_PATH.exists():
         archive = json.loads(ARCHIVE_PATH.read_text(encoding="utf-8"))
-        if archive.get("username", "").lower() != USERNAME.lower():
-            raise RuntimeError("Archive username mismatch; refusing to mix accounts.")
+        archive_username = (archive.get("username") or "").strip()
+        if archive_username.casefold() != USERNAME.casefold():
+            raise RuntimeError(
+                "Archive username mismatch; refusing to mix accounts. "
+                f"Archive is for '{archive_username}', but GITHUB_USERNAME is '{USERNAME}'. "
+                "Check the workflow environment variable before changing the archive."
+            )
     else:
         archive = {
             "schema_version": 1,
