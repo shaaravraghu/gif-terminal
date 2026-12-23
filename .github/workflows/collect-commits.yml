@@ -36,8 +36,8 @@ jobs:
 
       - name: Collect commits
         env:
-          GITHUB_TOKEN: \${{ secrets.STATS_TOKEN }}
-          GITHUB_USERNAME: \shaaravraghu
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_USERNAME: shaaravraghu
           COMMIT_BACKFILL_DAYS: '3650'
         run: python3 collect_commits.py
 
@@ -49,10 +49,10 @@ jobs:
 
       - name: Generate terminal GIF
         env:
-          GITHUB_TOKEN: \${{ secrets.STATS_TOKEN }}
-          GITHUB_USERNAME: \shaaravraghu
-          GITHUB_REPOSITORY_OWNER: \shaaravraghu
-          THEME: \${{ vars.THEME || 'default' }}
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_USERNAME: shaaravraghu
+          GITHUB_REPOSITORY_OWNER: shaaravraghu
+          THEME: ${{ vars.THEME || 'default' }}
           WALLPAPER: ${{ vars.WALLPAPER || '' }}
           SKIP_STATS_FETCH: '1'
         run: |
