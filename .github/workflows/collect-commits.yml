@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: commit-archive-and-gif
+  group: terminal-gif-pipeline
   cancel-in-progress: false
 
 jobs:
@@ -72,4 +72,8 @@ jobs:
             exit 0
           fi
           git commit -m "Update commit archive and terminal GIF [skip ci]"
+          # Merge any independent main-branch update that arrived during generation.
+          # Keep this run's freshly generated archive/statistics/GIF on file conflicts.
+          git fetch origin main
+          git merge --no-edit -X ours origin/main
           git push origin HEAD:main
