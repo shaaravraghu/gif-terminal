@@ -2,9 +2,9 @@
   "schema_version": 1,
   "username": "shaaravraghu",
   "created_at": "2026-12-23T04:36:37.923Z",
-  "last_updated": "2026-12-29T04:02:47.009466Z",
-  "last_successful_collection": "2026-12-29T04:02:07.260720Z",
-  "total_unique_commits": 3554,
+  "last_updated": "2026-12-30T02:17:06.735350Z",
+  "last_successful_collection": "2026-12-30T02:16:29.142007Z",
+  "total_unique_commits": 3556,
   "commits": {
     "7a12926db32718a8c02e2ba987374cb680d1e635": {
       "sha": "7a12926db32718a8c02e2ba987374cb680d1e635",
@@ -42653,10 +42653,34 @@
       "minute": 57,
       "message": "Add automation status table to the index",
       "url": "https://github.com/shaaravraghu/Instinct/commit/1059214773ddc9d8e46633c1c7e4822d37d46b30"
+    },
+    "45239240bf7a9b4c2f9e8035bda86f354e50545f": {
+      "sha": "45239240bf7a9b4c2f9e8035bda86f354e50545f",
+      "repository": "shaaravraghu/shaaravraghu",
+      "timestamp_utc": "2026-12-29T16:39:10Z",
+      "timestamp_ist": "2026-12-29T22:09:10+05:30",
+      "date": "2026-12-29",
+      "weekday": "Tue",
+      "hour": 22,
+      "minute": 9,
+      "message": "Fix URL formatting in GitHub Insights download step",
+      "url": "https://github.com/shaaravraghu/shaaravraghu/commit/45239240bf7a9b4c2f9e8035bda86f354e50545f"
+    },
+    "f9618dec8d2667cd4d413d6946b25cea2e4e4f4a": {
+      "sha": "f9618dec8d2667cd4d413d6946b25cea2e4e4f4a",
+      "repository": "shaaravraghu/shaaravraghu",
+      "timestamp_utc": "2026-12-29T16:37:40Z",
+      "timestamp_ist": "2026-12-29T22:07:40+05:30",
+      "date": "2026-12-29",
+      "weekday": "Tue",
+      "hour": 22,
+      "minute": 7,
+      "message": "Update GitHub Insights download URL in workflow",
+      "url": "https://github.com/shaaravraghu/shaaravraghu/commit/f9618dec8d2667cd4d413d6946b25cea2e4e4f4a"
     }
   },
   "collection_in_progress": false,
-  "collection_started_at": "2026-12-29T04:02:07.260720Z",
+  "collection_started_at": "2026-12-30T02:16:29.142007Z",
   "collection_mode": "incremental",
   "collection_scope": "owned, non-fork, non-archived repositories",
   "repositories_total": 71,
